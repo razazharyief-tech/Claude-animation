@@ -10,7 +10,7 @@ Each beat gets one start-frame image. A prompt is assembled from **fixed blocks*
 ```
 
 ### 1. STYLE LOCK (identical in every prompt)
-> Vertical 9:16 frame, 1080x1920. Flat 2D cartoon stick-figure characters composited into a detailed, cinematic 3D-rendered environment. Characters: large perfectly round off-white head, thick dark navy-black outline, small rounded bean-shaped clothed torso, arms and legs as single thick dark lines with round ends, tiny mitten hands, simple black oval eyes, short thick eyebrow strokes, simple line mouth. Characters are flat-shaded with soft environment-coloured tint and a thin rim light, and cast one soft contact shadow. Environment: richly detailed stylised 3D set, physically based materials, volumetric light, depth of field, gentle bloom on light sources, saturated cinematic colour grade. No text except the specified signage.
+> Vertical 9:16 frame, 1080x1920. Hybrid style: hand-drawn FLAT 2D cartoon stick-figure characters placed inside a FULL 3D environment (real 3D geometry, true perspective, 3D-modelled props and buildings, physically based lighting and shadows). The characters are 2D drawings, not 3D models; the world is 3D, not a painted backdrop. Characters: large perfectly round off-white head, thick dark navy-black outline, small rounded bean-shaped clothed torso, arms and legs as single thick dark lines with round ends, tiny mitten hands, simple black oval eyes, short thick eyebrow strokes, simple line mouth. Characters are flat-shaded with soft environment-coloured tint and a thin rim light, and cast one soft contact shadow. Environment: richly detailed stylised 3D set, physically based materials, volumetric light, depth of field, gentle bloom on light sources, saturated cinematic colour grade. No text except the specified signage.
 
 ### 2. CHARACTER LOCK (one per visible character, from continuity.json)
 > <NAME>: <hat/hair>, <face extras (moustache, glasses)>, <torso clothing with colours and details>, <signature prop>, <height relative to others>.
@@ -44,7 +44,7 @@ Example (original character, not from the reference):
 > Same character design, colours and proportions as previous frames; scene follows <previous beat>; <what changed: bandage on head / time is now sunset>.
 
 ### 11. NEGATIVE
-> No realistic humans, no 3D-modelled character bodies, no extra fingers, no text other than specified, no watermark, no logo, no captions, no extra characters, no change to outfit colours.
+> No realistic humans, no 3D-modelled or shaded-volume characters, no flat painted 2D background, no clay/plastic toy look on characters, no extra fingers, no text other than specified, no watermark, no logo, no captions, no extra characters, no change to outfit colours.
 
 ## Quality checks before generating video from a frame
 - Head stays a circle, outline thickness matches the previous frames, colours match the hex values in continuity.json.

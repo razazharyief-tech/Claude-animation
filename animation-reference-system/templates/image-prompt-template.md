@@ -10,4 +10,4 @@
 [8 PROPS & TEXT] <props + positions>; sign reads exactly "<TEXT>"
 [9 COMPOSITION SAFETY] keep 62–78% frame height free of faces/key text; subject in upper two thirds; layers: <fg> / <mid> / <bg>
 [10 CONTINUITY NOTE] same designs/colours as previous frames; follows <previous beat>; changed: <state change or none>
-[11 NEGATIVE] no realistic humans, no 3D character bodies, no extra characters, no text except specified, no watermark, no captions, no outfit colour changes
+[11 NEGATIVE] no realistic humans, no 3D-modelled or shaded-volume characters, no flat painted background, no extra characters, no text except specified, no watermark, no captions, no outfit colour changes

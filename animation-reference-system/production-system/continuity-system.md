@@ -7,6 +7,7 @@ All visual identity lives in one file per project: `continuity.json`. Every imag
 {
   "project": "string",
   "style_lock": "verbatim STYLE LOCK paragraph (image-prompt-framework.md section 1)",
+  "hybrid_lock": "characters: flat 2D drawings, constant outline, scene-light tint, one contact shadow; environment: full 3D geometry, perspective, parallax, PBR light",
   "characters": {
     "MAYA": {
       "role": "protagonist",

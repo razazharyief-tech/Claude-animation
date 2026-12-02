@@ -14,7 +14,7 @@ kit/.venv/bin/python kit/words.py <audio.wav> script.json              # word ti
 |---|---|---|---|
 | Storytelling structure | 15 | All 7 blueprint beats; hook in sentence 1; "You see," by 8 s; the question at 35–70%; the payoff reframes the hook | Script and timings |
 | Scene progression | 15 | Each scene is a cause or consequence of the last; 2–3 escalations; no scene removable without loss | Scene list |
-| Visual consistency | 15 | Zero design drift across the sheet (head shape, outline, colours, accessories, set landmarks) | Contact sheet |
+| Visual consistency | 15 | Zero design drift across the sheet (head shape, outline, colours, accessories, set landmarks); characters stay flat 2D and the world stays full 3D in every beat | Contact sheet |
 | Animation quality | 15 | Fast actions with eased holds; expression switches on stressed words; secondary motion on every impact; no warping limbs | Clips at 1× and 0.25× |
 | Camera & composition | 10 | Never still for > 2 s; varied shot sizes; caption band clear of faces; 3 depth layers | Contact sheet |
 | Scene transitions | 10 | Transitions motivated (camera move, match, wipe, dissolve + light); ≤ 3 unmotivated hard cuts | Sheet + edit |
@@ -25,6 +25,7 @@ kit/.venv/bin/python kit/words.py <audio.wav> script.json              # word ti
 **Thresholds:** ≥ 85 publish · 70–84 fix the flagged items · < 70 rework the story or shots.
 
 ## Mandatory flags (each one caps the total at 69 until fixed)
+- Hybrid broken: a character rendered with 3D volume/shading, or the environment flattening into a painted 2D backdrop (no parallax/perspective when the camera moves)
 - Character design changes between beats (inconsistent characters)
 - Limbs gaining volume, extra joints, warping hands (unnatural movement)
 - A face or key sign under the caption band

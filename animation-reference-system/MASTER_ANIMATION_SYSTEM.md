@@ -52,18 +52,18 @@ The voice is wall to wall from frame 1 to the last frame. There is a continuous 
 Scene = one story unit tied to one location and lighting state. Each clause gets a beat: establish (if new) → subject → detail/insert → exit move. Each number goes on an in-world object; each gag gets a literal image; the mechanism gets the longest hold.
 
 ### 8. Reusable production blueprint
-17 stages in `production-system/master-workflow.md`, with two execution paths: **A** (AI start-frame → image-to-video) and **B** (code: `/stick-figure` 2D engine or the three.js engine with 2D character cards).
+17 stages in `production-system/master-workflow.md`, with two execution paths: **A** (AI start-frame → image-to-video) and **B** (code: the three.js 3D engine with flat 2D character cards). Both keep the defining split: **2D characters, full 3D environment**.
 
 ### 9. AI image and video prompt methodology
 Prompts are assembled from **verbatim lock blocks** (style, character, set) plus per-beat variable blocks (lighting state, shot, position/action, expression, props/text, composition safety, continuity note, negative). Video prompts state start state, timed actions and expression switches tied to words, camera move with easing, what must stay still, end state and transition out.
 
 ### 10. Quality control standards
-A 100-point evidence-based scorecard (story 15, progression 15, consistency 15, animation 15, camera 10, transitions 10, acting 10, audio sync 5, rhythm 5). Eleven mandatory flags each cap the score at 69 until fixed. Every score cites timestamps from a 0.5 s contact sheet.
+A 100-point evidence-based scorecard (story 15, progression 15, consistency 15, animation 15, camera 10, transitions 10, acting 10, audio sync 5, rhythm 5). Twelve mandatory flags each cap the score at 69 until fixed. Every score cites timestamps from a 0.5 s contact sheet.
 
 ### Essential vs optional characteristics
 | Essential (without these it is not this style) | Optional (varies across the reference) |
 |---|---|
-| Flat 2D round-head stick characters in a 3D-looking world | Degree of environment realism (toon v2/v5 → near-photoreal v6) |
+| Flat 2D round-head stick characters inside a full 3D environment (real 3D sets, props and camera) | Degree of environment realism (toon v2/v5 → near-photoreal v6) |
 | Paradox hook in sentence 1, action in frame 1 | Second-person "you" (only v2) |
 | "You see," world rule; But/So/Yet escalation; an explicit question; one explanation device | Comedic vs tragic tone (v4 is a tragedy) |
 | Gapless fast deadpan VO, no intro/outro/CTA | Anachronistic analogy gags (v2 phone) |

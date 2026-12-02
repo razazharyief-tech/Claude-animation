@@ -13,3 +13,4 @@ END STATE: <final frame>
 TRANSITION OUT: <continuous move / push into object / wipe by object / hold for dissolve / hard cut>
 MUST STAY STILL: <list>
 MUST NOT CHANGE: character design, colours, outline thickness, head shape, set layout
+HYBRID LOCK: characters stay flat 2D drawings (no 3D volume, no back-view turnaround); environment stays full 3D with correct perspective/parallax; characters take scene light tint + one contact shadow

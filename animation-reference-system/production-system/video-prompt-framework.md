@@ -16,6 +16,7 @@ MOTION INTENSITY: <low / medium / high>; exaggeration only on <the gag or impact
 END STATE: <exact final frame, to cut or transition from>
 TRANSITION OUT: <continuous move into next beat / push into <object> / foreground wipe by <object> / hold for dissolve / hard cut>
 MUST STAY STILL: <list>. MUST NOT CHANGE: character design, colours, outline thickness, head shape, set layout.
+HYBRID LOCK: characters stay flat 2D drawings (constant outline, no 3D volume, no turnaround to back views); the environment stays full 3D with correct perspective and parallax during the camera move; characters take the scene light tint and keep one contact shadow.
 ```
 
 ## Motion vocabulary mapped to the reference
@@ -34,6 +35,7 @@ MUST STAY STILL: <list>. MUST NOT CHANGE: character design, colours, outline thi
 1. **One main action per clip.** If the VO line has two actions, split it into two beats.
 2. Always state an **ease** and **holds**. The reference look comes from fast action between long holds.
 3. Specify the **word and time** for each expression switch.
-4. Always list what stays still; video models drift backgrounds and redesign characters if this isn't stated.
-5. Keep clips that need to match-cut 0.3 s longer at both ends for editing handles.
-6. For Path B (code), the same fields map onto `shots.js`: START/END STATE = keyframes, FACE = expression switch times, CAMERA = `place(cam, kf(...))`.
+4. Always include the HYBRID LOCK line: video models tend to either inflate 2D characters into 3D or flatten the world when the camera moves.
+5. Always list what stays still; video models drift backgrounds and redesign characters if this isn't stated.
+6. Keep clips that need to match-cut 0.3 s longer at both ends for editing handles.
+7. For Path B (code), the same fields map onto `shots.js`: START/END STATE = keyframes, FACE = expression switch times, CAMERA = `place(cam, kf(...))`.

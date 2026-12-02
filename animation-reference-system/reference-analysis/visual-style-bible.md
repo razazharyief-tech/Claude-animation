@@ -2,6 +2,27 @@
 
 Core principle (confirmed by v1's own analysis and visible in v2–v6): **"Stickman 2D, dunia 3D"** (a plain 2D character in a detailed 3D world). The flat character keeps the eye on the expression; the rich world makes the video look expensive.
 
+## 0. Hybrid construction: 2D characters, full 3D environment
+This is the defining technique. The **world is real 3D** and the **characters are flat 2D drawings** placed inside it.
+
+**Evidence that the environment is full 3D (not painted backdrops):**
+- The camera travels *through* the sets with true perspective and parallax: the bullet-cam down the street (v2 0.7–3.0), the orbit/crane around the jar showing all 8 dragons from changing angles (v5 7.5–13.0), the dolly along the coaster rails (v3 10–15), the chase-cam behind the cruiser through town (v6 23–24), the driver POV from inside the car's 3D interior (v6 43.5–58).
+- 3D props behave physically: cars crash, crumple and flip on end (v6 3.5, 41.0), the tree falls (v6 32), the palace collapses into rubble (v5 46–48), and the cut-away inside the jar shows a modelled pendulum and rods (v5 48.5–55).
+- Lighting is 3D: cast shadows that lengthen at sunset (v2 26–30), volumetric rays (v5 30–31), wet-street reflections (v4 5–6), headlights in fog (v6 45–48), and real depth of field.
+
+**Evidence that the characters are 2D:**
+- Flat fills with a constant-thickness dark outline, single-line limbs, and faces drawn as symbols (oval eyes, line mouths) in every shot, including extreme close-ups (v2 20.0, v4 61.0).
+- No 3D shading volume on heads or bodies, only a flat tint and a thin rim from the scene light.
+- When the camera moves around them, they stay readable from the front or three-quarter view (drawn poses), with no visible 3D turnaround.
+
+**How the two are married (the rules to reproduce):**
+1. Characters **receive the scene's light colour** (blue sky tint by day, purple/blue at night, amber indoors, orange at sunset) so they sit in the world.
+2. Each character casts **one soft contact shadow** on the 3D ground; there are no detailed self-shadows.
+3. 3D foreground objects **occlude** characters (boardwalk posts, a car window frame around the sheriff, portcullis bars in front of the inventor), which sells the depth.
+4. Characters obey the **same depth of field** as the world (blurred when out of focus).
+5. The outline stays crisp at every scale; the 3D world carries all texture, material and lighting detail.
+6. Camera moves stay within angles where a flat character reads well (front, three-quarter, side). Extreme top-down angles are used on objects (the jar interior), not on characters.
+
 ## A. Character design
 
 ### Construction (measured on full-resolution frames: v2 @9.6, v4 @61.0, v5 @5.6, v3 @5.8)

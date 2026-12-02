@@ -3,8 +3,10 @@
 Target output: a 1080×1920, 30 fps, 50–75 s narrative short in the style analysed in `../reference-analysis/`. The stories, characters, dialogue and assets must be **original**: reuse the methodology, never Rick's Clips' characters, scripts or designs.
 
 Two execution paths share stages 1–10 and 14–17:
-- **Path A — AI generation:** a start-frame image per beat (image model) → image-to-video per beat (video model) → edit. Best for rich 3D-looking worlds.
-- **Path B — code animation:** the installed `/stick-figure` engine (2D canvas, word-synced, SFX in code) or the three.js engine from `/zach-d-films` with flat 2D characters placed as cards in a 3D set. Best for exact word sync and repeatability.
+The format is always **2D characters in a full 3D environment** (see "Hybrid construction" in `../reference-analysis/visual-style-bible.md`). Both paths must keep that split: the world is real 3D geometry with a moving 3D camera; the characters stay flat 2D drawings.
+
+- **Path A — AI generation:** a start-frame image per beat (image model) → image-to-video per beat (video model) → edit. The prompts must ask for a 3D-rendered environment *and* flat 2D-drawn characters; the video prompt must forbid the character turning into a 3D model.
+- **Path B — code animation (3D engine):** the three.js engine from `/zach-d-films` builds and lights the 3D set and moves the camera. Each character is a **flat 2D card**: a plane with a hand-drawn/canvas-drawn character texture with outline, swapped per pose and expression, kept turned to face the camera, tinted by the scene light, with a soft contact-shadow decal on the ground. Best for exact word sync and repeatability. (The `/stick-figure` engine is **not** suitable here: its environments are 2D.)
 
 | # | Stage | Purpose | Inputs | Outputs | Quality requirement |
 |---|---|---|---|---|---|
@@ -43,6 +45,6 @@ Two execution paths share stages 1–10 and 14–17:
 
 ## Tooling available in this workspace
 - Voice + word timing: `kit/.venv` (Kokoro TTS, Parakeet word timings) from the installed animation-skills repo.
-- Word-synced code animation: `/stick-figure` skill (2D) and `/zach-d-films` engine (three.js).
+- Word-synced code animation: the `/zach-d-films` engine (three.js 3D sets, camera, lighting, depth of field, bloom, word-timed captions), extended with 2D character cards. The `/stick-figure` engine's 2D rig, faces and SFX code can be borrowed for drawing the character textures, but not for environments.
 - Evidence and contact sheets for QC: `tools/contact_sheet.sh` in this folder.
 - AI image/video generation: any image-to-video model; the prompt frameworks are model-agnostic.

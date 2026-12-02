@@ -18,7 +18,7 @@ All five story videos (v2–v6) share one production style, the one credited as 
 \*ffmpeg scene score > 0.18. All files: 1080×1920, 30 fps, AAC 44.1 kHz.
 
 ## One-paragraph definition of the style
-A **55–80 s vertical narrative short** that tells a self-contained story (fable, odd historical device or human-behaviour quirk), with **flat 2D stick-figure characters** (big off-white circle heads, thick dark outlines, single-line limbs) acting inside **detailed, lit 3D environments**. A **fast, deadpan, continuous voiceover** (≈218–234 wpm) drives everything. **Big one- to three-word captions** sit at about 70% of the frame height, and the **camera is almost never still**. The story opens mid-action with a paradoxical claim, escalates with "But / So / Yet" beats, poses an explicit mystery, explains it with a concrete analogy or a cut-away mechanism, and ends on a twist or payoff line. There is no call to action.
+A **55–80 s vertical narrative short** that tells a self-contained story (fable, odd historical device or human-behaviour quirk), with **flat 2D stick-figure characters** (big off-white circle heads, thick dark outlines, single-line limbs) acting inside **full 3D environments** (real 3D sets, props, lighting and a moving 3D camera). A **fast, deadpan, continuous voiceover** (≈218–234 wpm) drives everything. **Big one- to three-word captions** sit at about 70% of the frame height, and the **camera is almost never still**. The story opens mid-action with a paradoxical claim, escalates with "But / So / Yet" beats, poses an explicit mystery, explains it with a concrete analogy or a cut-away mechanism, and ends on a twist or payoff line. There is no call to action.
 
 ## Answers to the 17 inspection points (summary; details in the linked files)
 
