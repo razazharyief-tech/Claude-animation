@@ -1,0 +1,10 @@
+He@0.16 bent@0.24 the@0.48 roller@0.56 coaster's@0.88 loop@1.36 out@1.68 of@1.84 shape.@1.92
+You@2.48 see,@2.64 it's@2.88 the@3.12 first@3.28 ride@3.44 ever@3.84 to@4.16 go@4.32 upside@4.48 down,@4.96 and@5.36 it@5.52 cost@5.68 him@5.92 everything.@6.24
+So,@6.96 of@7.20 course,@7.36 his@7.60 rival@7.84 copies@8.16 it@8.56 bolt@8.72 for@9.04 bolt.@9.20
+But@9.76 the@10.00 night@10.08 before@10.40 opening,@10.64 his@11.12 test@11.28 dummy@11.60 comes@12.00 back@12.16 crushed@12.40 like@12.88 a@13.04 soda@13.12 can.@13.52
+But@13.92 he@14.08 can't@14.16 miss@14.40 the@14.64 opening,@14.72 so@15.20 he@15.36 grabs@15.44 a@15.76 hammer@15.92 and@16.24 beats@16.40 the@16.80 bottom@16.96 into@17.28 a@17.52 long,@17.76 lazy@18.16 curve.@18.56
+Does@19.12 he@19.28 know@19.36 what@19.52 he's@19.68 doing?@19.84
+Not@20.32 really.@20.56
+His@20.96 rival@21.20 laughs,@21.60 then@22.08 sneaks@22.32 in@22.72 and@22.88 cranks@23.04 the@23.52 sides@23.60 together@23.92 until@24.32 the@24.56 loop@24.64 is@25.04 tall@25.20 and@25.52 skinny,@25.68 so@26.24 the@26.40 first@26.56 cart@26.72 will@27.12 snap@27.28 like@27.60 a@27.76 twig.@27.84
+The@28.40 next@28.56 morning,@28.72 the@29.12 town@29.28 lines@29.60 up@29.92 at@30.08 the@30.16 rival's@30.32 perfect@30.88 circle,@31.20 and@31.60 the@31.68
+wrote v3.words.json

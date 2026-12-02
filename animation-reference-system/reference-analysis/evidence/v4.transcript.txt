@@ -1,0 +1,25 @@
+He@0.16 sold@0.32 his@0.56 happiest@0.80 memory@1.28 to@1.68 a@1.84 stranger@2.00 behind@2.48 a@2.72 counter.@2.88
+You@3.44 see,@3.60 memories@3.84 are@4.24 money@4.40 here.@4.80
+There's@5.12 a@5.28 shop@5.44 on@5.68 every@5.92 corner@6.16 that'll@6.56 pull@6.88 one@7.12 right@7.28 out@7.52 of@7.68 your@7.76 skull.@7.92
+Landlords@8.48 take@8.96 rent@9.12 and@9.36 birthdays,@9.52 and@10.08 a@10.24 bag@10.32 of@10.56 groceries@10.64 costs@11.20 the@11.52 day@11.68 you@11.84 learn@12.00 to@12.24 ride@12.32 a@12.48 bike.@12.56
+The@13.04 city@13.20 is@13.44 split@13.52 in@13.84 two@14.08 by@14.32 a@14.48 giant@14.64 wall.@15.04
+On@15.52 one@15.68 side,@15.84 the@16.24 rich@16.40 just@16.72 buy@16.88 everyone@17.20 else's@17.52 summers.@17.84
+So@18.48 some@18.64 guy@18.88 over@19.12 there@19.28 has@19.52 been@19.68 to@19.76 the@19.84 Bahamas@19.92 300@20.56 times@21.20 without@21.52 leaving@21.76 his@22.08 couch.@22.24
+On@22.72 the@22.88 other@22.96 side,@23.12 people@23.60 stare@23.84 at@24.16 old@24.32 photos@24.56 of@24.88 themselves@25.04 smiling@25.52 with@26.16 no@26.32 idea@26.56 why.@26.88
+And@27.36 since@27.52 the@27.76 rich@27.84 only@28.16 want@28.40 the@28.56 good@28.72 stuff,@28.88 The@29.36 happier@29.52 the@29.92 memory,@30.00 the@30.48 more@30.56 it@30.80 pays.@30.88
+Jerry@31.36 only@31.76 sold@32.00 his@32.24 to@32.48 cover@32.64 rent.@32.88
+But@33.36 that@33.52 same@33.68 week,@33.84 his@34.24 little@34.40 brother@34.64 gets@34.96 sick.@35.20
+And@35.68 every@35.84 night@36.08 in@36.40 the@36.48 hospital,@36.56 he@37.12 begs@37.28 for@37.68 the@37.84 same@38.00 bedtime@38.24 story.@38.80
+The@39.28 summer@39.36 they@39.68 caught@39.84 a@40.00 frog@40.08 the@40.48 size@40.56 of@40.80 a@40.88 football@41.04 at@41.52 the@41.60 lake.@41.68
+But@42.16 the@42.24 medicine@42.32 costs@42.72 way@43.12 more@43.36 than@43.52 rent.@43.68
+So@44.08 Jerry@44.24 goes@44.64 back@44.80 and@45.04 sells@45.20 that@45.52 summer@45.68 for@46.08 a@46.24 week@46.40 of@46.64 it.@46.72
+The@47.04 best@47.20 birthday@47.44 he@47.92 ever@48.08 had@48.40 pays@48.64 for@48.88 the@49.04 surgery.@49.12
+And@49.68 soon,@49.84 he's@50.16 selling@50.40 whole@50.80 years@51.12 until@51.60 his@51.92 head@52.08 is@52.32 mostly@52.48 bad@52.88 days@53.20 and@53.44 bus@53.60 rides.@53.84
+His@54.40 brother@54.56 keeps@54.88 getting@55.20 worse@55.44 until@55.92 there's@56.16 only@56.40 one@56.64 good@56.96 year@57.20 left.@57.44
+And@57.84 the@57.92 guy@58.00 behind@58.24 the@58.48 counter@58.56 stares@58.96 at@59.28 him@59.36 and@59.52 says,@59.68 kid,@60.08 you@60.48 sell@60.64 this.@60.96
+There's@61.44 nothing@61.68 happy@62.00 left@62.40 in@62.64 there.@62.72
+He@63.12 sells@63.20 it@63.44 anyway,@63.60 and@64.00 it@64.16 pays@64.32 for@64.80 everything.@65.04
+A@65.68 week@65.76 later,@66.00 his@66.32 brother@66.56 sits@66.80 up@67.12 in@67.28 bed,@67.36 cured,@67.76 and@68.32 says,@68.40 Hey@68.80 Jerry,@69.04 tell@69.52 me@69.68 the@69.76 frog@69.84 story.@70.24
+And@70.64 Jerry@70.80 has@71.20 no@71.44 idea@71.68 who@72.08 this@72.24 kid@72.40 is.@72.64
+He@73.12 sold@73.28 every@73.68 happy@74.00 year@74.48 he@74.72 ever@74.88 had,@75.20 and@75.60 his@75.76 brother@75.92 was@76.24 in@76.48 every@76.72 single@76.96 one.@77.36
+wrote v4.words.json

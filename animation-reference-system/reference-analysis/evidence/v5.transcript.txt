@@ -1,0 +1,20 @@
+He@0.16 put@0.32 a@0.40 bronze@0.48 ball@0.88 in@1.20 a@1.36 dragon's@1.44 mouth@1.92 and@2.32 told@2.48 the@2.72 emperor,@2.80 if@3.36 this@3.52 ever@3.68 falls@4.00 out,@4.32 run.@4.72
+The@5.36 whole@5.52 court@5.76 burst@6.16 out@6.48 laughing.@6.72
+You@7.36 see,@7.44 there@7.76 were@7.92 eight@8.08 dragons@8.32 coiled@8.88 around@9.36 a@9.60 giant@9.76 bronze@10.08 jar,@10.48 each@11.04 holding@11.20 a@11.52 ball@11.60 over@11.92 a@12.16 frog's@12.24 open@12.80 mouth.@12.96
+But@13.44 the@13.60 emperor@13.68 had@14.08 the@14.24 biggest@14.40 army@14.80 in@15.12 the@15.28 world,@15.36 and@15.76 he@15.92 wasn't@16.08 about@16.40 to@16.56 run@16.72 from@16.96 a@17.12 jar.@17.20
+Weeks@17.76 later,@18.08 a@18.48 ball@18.64 fell,@18.96 but@19.36 nothing@19.60 happened.@19.84
+Not@20.40 even@20.56 a@20.72 ripple@20.80 in@21.28 the@21.36 emperor's@21.44 wine.@21.92
+Now@22.40 they@22.64 laughed@22.80 even@23.28 harder.@23.52
+The@24.16 emperor@24.32 called@24.72 it@24.88 the@25.04 world's@25.20 most@25.52 expensive@25.76 toy@26.40 and@26.80 threw@26.96 the@27.28 inventor@27.44 out@27.84 of@28.00 the@28.16 city,@28.24 jar@28.64 and@29.04 all.@29.20
+So@29.52 he@29.76 dragged@29.92 it@30.24 up@30.40 a@30.56 hill@30.64 outside@30.88 the@31.28 walls@31.36 and@31.76 lived@31.92 there@32.24 alone.@32.40
+Then,@32.96 one@33.28 night,@33.52 a@33.92 ball@34.08 dropped,@34.40 then@34.88 another,@35.12 then@35.60 all@35.84 eight@36.08 at@36.48 once.@36.64
+He@37.12 ran@37.28 to@37.52 the@37.60 city@37.68 gates,@38.00 screaming@38.48 for@38.96 everyone@39.20 to@39.60 get@39.76 out.@40.00
+Hey,@40.48 it's@40.80 the@41.04 toy@41.20 guy.@41.44
+Did@41.84 your@42.00 frogs@42.16 get@42.56 hungry@42.72 again?@43.12
+The@43.52 guards@43.60 laughed@43.92 him@44.32 all@44.56 the@44.72 way@44.88 back@45.04 up@45.20 the@45.36 hill.@45.44
+The@45.92 next@46.00 morning,@46.24 the@46.64 palace@46.80 was@47.20 a@47.44 pile@47.60 of@47.92 rubble.@48.08
+Inside@48.64 the@48.96 jar@49.12 hung@49.44 a@49.68 heavy@49.76 pendulum,@50.08 with@50.64 a@50.80 rod@50.88 pointing@51.28 at@51.60 each@51.68 dragon.@51.92
+The@52.56 slightest@52.64 nudge,@53.04 and@53.52 the@53.60 pendulum@53.76 swung@54.24 into@54.56 a@54.72 rod,@54.80 the@55.28 rod@55.36 snapped@55.60 the@56.00 dragon's@56.08 jaw@56.48 open,@56.80 and@57.20 the@57.36 ball@57.44 dropped.@57.68
+One@58.32 ball@58.56 meant@58.88 a@59.04 nudge@59.20 from@59.52 far@59.68 away.@59.92
+All@60.40 eight@60.64 meant@60.96 the@61.20 biggest@61.36 earthquake@61.68 the@62.24 empire@62.40 had@62.80 ever@63.04 seen@63.28 was@63.68 right@63.92 underneath@64.16 them.@64.56
+wrote v5.words.json

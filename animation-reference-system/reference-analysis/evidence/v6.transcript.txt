@@ -1,0 +1,16 @@
+If@0.00 you@0.32 plant@0.48 a@0.72 tree@0.88 beside@1.20 an@1.52 empty@1.68 road,@2.00 cars@2.48 will@2.80 steer@2.96 right@3.44 into@3.60 it.@3.84
+You@4.24 see,@4.40 the@4.64 road@4.72 runs@5.04 dead@5.36 straight@5.68 for@6.08 miles,@6.24 and@6.88 the@7.04 only@7.12 thing@7.28 beside@7.52 it@7.92 is@8.08 this@8.24 one@8.48 tree.@8.72
+But@9.36 somehow,@9.52 somebody@10.16 hits@10.56 it@10.96 every@11.12 week.@11.36
+So,@11.92 the@12.16 town@12.24 nails@12.56 a@12.96 giant@13.04 flashing@13.44 arrow@13.92 to@14.24 it@14.40 so@14.56 nobody@14.80 can@15.12 miss@15.28 it.@15.52
+Yet@15.84 the@16.00 crashes@16.08 double.@16.64
+The@17.12 tow@17.20 truck@17.44 guy@17.76 starts@18.00 parking@18.16 out@18.56 there@18.72 with@18.88 a@18.96 lawn@19.04 chair,@19.36 and@19.76 he's@19.92 never@20.16 made@20.40 more@20.64 money@20.80 in@21.12 his@21.28 life.@21.36
+Eventually,@21.92 the@22.40 sheriff@22.56 drives@22.96 out@23.28 to@23.44 see@23.52 what's@23.68 going@23.92 on.@24.08
+He@24.40 goes@24.56 15@24.80 miles@25.20 an@25.52 hour@25.68 with@25.92 both@26.08 hands@26.32 on@26.56 the@26.72 wheel@26.80 and@27.20 slams@27.44 right@27.92 into@28.16 it.@28.32
+He@28.72 climbs@28.88 out@29.20 furious,@29.44 grabs@30.16 an@30.48 axe@30.56 off@30.80 the@30.96 tow@31.04 truck@31.28 and@31.68 chops@31.76 the@32.16 thing@32.24 down,@32.40 while@32.80 the@32.96 tow@33.04 truck@33.28 guy@33.60 watches@33.84 his@34.16 whole@34.32 business@34.56 fall@35.04 over.@35.28
+The@35.68 second@35.84 his@36.08 cruiser's@36.24 fixed,@36.80 the@37.20 sheriff@37.28 drives@37.68 back@38.00 out@38.16 to@38.32 enjoy@38.48 his@38.88 nice@39.04 empty@39.36 road@39.76 and@40.16 plows@40.32 straight@40.88 into@41.20 the@41.36 stump.@41.52
+So@42.16 how@42.40 does@42.56 this@42.72 keep@42.88 happening?@43.12
+Well,@43.76 it's@44.00 called@44.24 target@44.48 fixation.@44.96
+After@45.68 miles@45.92 of@46.40 nothing,@46.56 that@47.12 tree@47.28 sticks@47.68 out@48.00 like@48.16 a@48.32 lighthouse,@48.48 especially@49.20 with@49.60 a@49.76 giant@49.92 flashing@50.32 arrow@50.72 pointing@51.12 at@51.36 it.@51.44
+So@51.76 every@52.00 driver's@52.16 eyes@52.72 lock@52.96 onto@53.28 it@53.60 and@53.76 won't@53.92 let@54.16 go.@54.32
+And@54.72 while@54.80 they@55.04 stare,@55.20 their@55.60 hands@55.84 slowly@56.16 turn@56.64 the@56.96 wheel@57.04 toward@57.36 it,@57.60 even@57.92 when@58.16 it's@58.24 just@58.48 a@58.64 stump.@58.80
+wrote v6.words.json

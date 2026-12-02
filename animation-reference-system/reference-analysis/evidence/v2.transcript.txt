@@ -1,0 +1,19 @@
+The@0.00 fastest@0.24 gun@0.64 in@0.96 the@1.04 West@1.12 had@1.44 one@1.68 rule,@1.92 never@2.48 draw@2.72 first.@3.20
+Imagine@3.76 you're@4.08 standing@4.32 in@4.64 the@4.80 street@4.88 at@5.20 noon,@5.36 staring@5.84 down@6.16 a@6.40 guy@6.48 everyone@6.80 calls@7.20 slow@7.60 Eddie.@7.92
+His@8.40 hands@8.56 are@8.80 at@8.96 his@9.12 sides,@9.20 he@9.76 hasn't@9.84 even@10.16 looked@10.32 at@10.56 his@10.72 gun,@10.80 and@11.20 he@11.36 just@11.44 nods@11.60 at@12.00 you@12.08 and@12.24 says,@12.40 after@12.88 you.@13.20
+So@13.60 you@13.76 grab@13.92 for@14.16 your@14.32 gun@14.48 faster@14.80 than@15.12 you've@15.28 ever@15.60 moved@15.84 in@16.16 your@16.24 life.@16.40
+Yet@16.88 you're@17.12 face@17.36 down@17.68 in@17.92 the@18.00 dirt@18.08 before@18.40 it@18.64 clears@18.72 the@19.04 holster.@19.20
+How@19.84 is@20.00 that@20.08 possible?@20.24
+Eddie@20.80 isn't@21.20 even@21.44 fast.@21.68
+He'd@22.24 lose@22.48 a@22.64 race@22.72 to@22.96 the@23.12 saloon@23.20 against@23.68 a@23.92 guy@24.00 carrying@24.24 two@24.64 beers.@24.88
+But@25.52 men@25.68 ride@25.92 in@26.24 from@26.40 three@26.64 states@26.88 away@27.28 to@27.52 duel@27.60 him,@28.00 and@28.32 every@28.48 one@28.72 of@28.88 them@29.04 goes@29.28 down@29.52 the@29.76 exact@29.92 same@30.32 way.@30.56
+The@31.04 only@31.20 weird@31.36 thing@31.76 anyone@31.92 ever@32.32 notices@32.48 is@33.04 that@33.20 Eddie@33.36 never@33.84 looks@34.00 at@34.24 your@34.40 face.@34.56
+He@35.04 just@35.20 stares@35.36 at@35.68 your@35.84 hand.@36.00
+You@36.48 see,@36.64 think@36.88 about@37.04 the@37.28 last@37.44 time@37.68 your@37.84 phone@38.08 slid@38.40 off@38.64 a@38.80 table.@38.96
+You@39.36 caught@39.52 it@39.76 before@39.92 you@40.16 even@40.32 realized@40.56 it@41.04 was@41.20 falling.@41.28
+Because@41.76 you@42.00 never@42.16 decided@42.40 to@42.88 catch@42.96 it,@43.20 your@43.52 body@43.68 just@44.00 did.@44.16
+But@44.64 when@44.80 you@44.88 went@45.04 for@45.20 your@45.36 gun,@45.52 you@46.00 had@46.16 to@46.32 decide@46.48 the@46.88 exact@47.04 moment@47.44 to@47.84 draw.@48.00
+And@48.48 that@48.56 tiny@48.72 decision@49.12 slowed@49.68 your@50.08 hand@50.24 down.@50.48
+Eddie@50.88 never@51.36 decides@51.60 anything.@52.08
+He@52.64 just@52.80 waits@52.96 for@53.20 your@53.36 hand@53.52 to@53.76 twitch@53.84 and@54.24 lets@54.40 his@54.64 body@54.80 react@55.12 on@55.44 its@55.60 own.@55.68
+wrote v2.words.json
