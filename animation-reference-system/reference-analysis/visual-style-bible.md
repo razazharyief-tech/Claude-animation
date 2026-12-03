@@ -100,3 +100,14 @@ Measured on full-resolution frames: v2 9.6 s (Eddie medium close-up), v4 0.5 s (
 | Render size | Native 1080×1920 (lines are crisp) | Render natively at 1080×1920; character canvases at 2× |
 | Sky | Flat cartoon cumulus with soft blue undersides; warm sun glow | `clouds()` and `sunGlow()` sprites |
 | Depth | Atmospheric haze on distant layers plus depth of field | Scene fog matched to the horizon colour + bokeh pass |
+
+## G. Realistic-world recipe (v6 look: 2D characters in a photographic 3D world)
+The user's direction: the background must be a **real-looking 3D world with depth of field, not flat**. What works (`demo-real/`):
+1. **Ground-projected HDRI** (`GroundedSkybox`, three.js addon): a photographic 360° capture (CC0, Poly Haven, e.g. `belfast_farmhouse`) projected onto a dome with a flat ground, so the near ground moves with real parallax. Lighting comes from the same HDRI (PMREM, 2k .hdr); the visible background uses the 8k tonemapped JPG (`toneMapped = false`, `fog = false`).
+2. **Sun matched to the HDRI:** find the brightest pixel → direction (here (0.742, 0.634, 0.215), 39° elevation) → DirectionalLight with soft shadows, so 3D props and the characters' contact shadows agree with the photo.
+3. **Real 3D vegetation in the foreground and midground:** CC0 glTF grass clumps, dandelions, ferns and shrubs, instanced; PBR dirt for the path; soft-edged texture patches that fade into the projected ground.
+4. **Strong, alpha-aware depth of field:** a long lens (fov ≈ 30), a low camera at grass height, and foreground plants close to the lens. The stock BokehPass writes every cut-out card as a solid rectangle into depth (the background around a 2D character stays sharp in a box). Fix: render the depth pass with per-material `MeshDepthMaterial({ map, alphaTest })` and skip sprites (see `demo-real/src/main.js`).
+5. **Rack focus** as a motivated move: foreground plant → character on the word that names him.
+6. **No toon outlines on the realistic world** (the 2D characters keep theirs); light fog only for aerial perspective.
+7. Avoid alpha-card trees in the DOF path (dense leaf cards still cost a lot in software rendering); let the HDRI provide the trees.
+Render cost: ≈ 13–20 s per 1080×1920 frame in this GPU-less container.
