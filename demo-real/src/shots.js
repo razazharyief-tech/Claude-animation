@@ -36,7 +36,7 @@ function parts(root) {
   root.traverse(o => { if (o.isMesh) { const g = o.geometry.clone(); g.applyMatrix4(o.matrixWorld); out.push({ g, m: o.material }); } });
   return out;
 }
-function scatter(scene, root, pts, { castShadow = true } = {}) {
+function scatter(scene, root, pts, { castShadow = window.QUALITY?.grassShadow ?? true } = {}) {
   const ps = parts(root);
   for (const { g, m } of ps) {
     if (m.map) m.map.anisotropy = 8; m.alphaTest = m.alphaTest || 0.4; m.side = THREE.DoubleSide; m.envMapIntensity = 0.9;
@@ -74,8 +74,8 @@ function shot({ makeStage }) {
   const near = (zmin, zmax, xmin = -7, xmax = 6) => ({ x: xmin + r() * (xmax - xmin), z: zmin + r() * (zmax - zmin), ry: r() * 6.28, s: 0.7 + r() * 0.7 });
   // grass: background band, mid band, and a foreground band close to the lens (blurred by DOF)
   const okPath = p => Math.abs(p.z - pathZ) > 0.55;
-  scatter(scene, A.grass_medium_01, pts(260, () => near(-6, -0.6, -8, 8)).filter(okPath));
-  scatter(scene, A.grass_medium_02, pts(120, () => near(0.6, 2.6)).filter(okPath));
+  scatter(scene, A.grass_medium_01, pts(Math.round(260 * (window.QUALITY?.grass ?? 1)), () => near(-6, -0.6, -8, 8)).filter(okPath));
+  scatter(scene, A.grass_medium_02, pts(Math.round(120 * (window.QUALITY?.grass ?? 1)), () => near(0.6, 2.6)).filter(okPath));
   scatter(scene, A.dandelion_01, [{ x: -2.35, z: 2.1, ry: 1, s: 1.25 }, { x: -2.05, z: 2.3, ry: 2, s: 1.1 }, { x: 0.7, z: 1.5, ry: 0.4, s: 1.1 }, { x: -3.2, z: -1.0, ry: 0, s: 1 }, { x: 1.6, z: -1.2, ry: 2, s: 1 }]);
   scatter(scene, A.fern_02, [{ x: -2.9, z: 2.0, ry: 0.5, s: 0.9 }, { x: 2.2, z: 1.7, ry: 2.1, s: 1.0 }]);
   scatter(scene, A.shrub_01, [{ x: -3.6, z: -3.4, ry: 0.3, s: 1.1 }, { x: 2.8, z: -3.9, ry: 1.4, s: 1.3 }, { x: 5.0, z: -2.6, ry: 2.4, s: 0.9 }]);

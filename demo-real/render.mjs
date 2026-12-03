@@ -21,7 +21,7 @@ const browser = await chromium.launch({ args: [...GL, '--ignore-gpu-blocklist'] 
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
 page.on('pageerror', e => console.log('[pageerror]', e.message));
-await page.goto(`http://localhost:${port}/index.html?render=1`);
+await page.goto(`http://localhost:${port}/index.html?render=1${process.env.QS ? '&' + process.env.QS : ''}`);
 await page.waitForFunction(() => window.renderAt && window.ready);
 await page.evaluate(() => window.ready);
 const shot = () => page.screenshot({ clip: { x: 0, y: 0, width: 1080, height: 1920 }, type: 'png' });
@@ -32,8 +32,9 @@ if (mode === 'stills') {
   for (const t of a.split(',').map(Number)) {
     const t0 = Date.now();
     await page.evaluate(t => window.renderAt(t), t);
+    const t1 = Date.now();
     fs.writeFileSync(path.join(b, `t_${t.toFixed(2)}.png`), await shot());
-    console.log('still', t, Date.now() - t0, 'ms');
+    console.log('still', t, 'render', t1 - t0, 'ms', 'screenshot', Date.now() - t1, 'ms');
   }
 } else {
   const fps = Number(b || 30), dur = await page.evaluate(() => window.DURATION);
@@ -49,7 +50,7 @@ if (mode === 'stills') {
       const done = n - n0 + 1, total = n1 - n0, ms = (Date.now() - T0) / done, p = done / total;
       const eta = Math.round(ms * (total - done) / 1000), bar = '█'.repeat(Math.round(p * 30)).padEnd(30, '░');
       process.stderr.write(`\r[${bar}] ${(p * 100).toFixed(0).padStart(3)}%  ${done}/${total} frames  ${(ms / 1000).toFixed(1)} s/frame  ETA ${Math.floor(eta / 60)}m${String(eta % 60).padStart(2, '0')}s `);
-      fs.writeFileSync('render-progress.json', JSON.stringify({ percent: +(p * 100).toFixed(1), done, total, secPerFrame: +(ms / 1000).toFixed(2), etaSec: eta, out: a }));
+      fs.writeFileSync(`render-progress${process.env.PART ? '-' + process.env.PART : ''}.json`, JSON.stringify({ percent: +(p * 100).toFixed(1), done, total, secPerFrame: +(ms / 1000).toFixed(2), etaSec: eta, out: a }));
     }
   }
   ff.stdin.end();

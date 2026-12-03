@@ -9,8 +9,12 @@ import { SHOTS, CAPTIONS, DURATION, FADES, preload } from './shots.js';
 export { renderer };
 
 const W = 1080, H = 1920;
+// quality knobs (URL): scale = internal 3D resolution (captions stay full-res), shadow = shadow map size, msaa = samples, grass = vegetation density
+const QP = new URLSearchParams(location.search);
+const SCALE = +(QP.get('scale') || 1), SHADOW = +(QP.get('shadow') || 4096), MSAA = +(QP.get('msaa') ?? 4);
+window.QUALITY = { scale: SCALE, shadow: SHADOW, msaa: MSAA, grass: +(QP.get('grass') || 1), dof: QP.get('dof') !== '0', grassShadow: QP.get('gs') !== '0' };
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(1);
+renderer.setPixelRatio(SCALE);
 renderer.setSize(W, H);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
@@ -70,7 +74,7 @@ export function makeStage({ shadowSize = 3, sunDir = [-3, 6, 4], sun = 2.3 } = {
   const hemi = new THREE.HemisphereLight(0xcfe4ff, 0x7f93ad, 0.75); scene.add(hemi);
   const key = new THREE.DirectionalLight(0xfff3e6, sun);
   key.position.set(...sunDir); key.castShadow = true;
-  key.shadow.mapSize.set(4096, 4096);
+  key.shadow.mapSize.set(SHADOW, SHADOW);
   const c = key.shadow.camera; c.left = c.bottom = -shadowSize; c.right = c.top = shadowSize; c.near = 0.5; c.far = 30;
   key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; key.shadow.radius = 4;
   scene.add(key, key.target);
@@ -80,7 +84,7 @@ export function makeStage({ shadowSize = 3, sunDir = [-3, 6, 4], sun = 2.3 } = {
 }
 
 // ---------- post ----------
-const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType });
+const rt = new THREE.WebGLRenderTarget(W * SCALE, H * SCALE, { samples: MSAA, type: THREE.HalfFloatType });
 const composer = new EffectComposer(renderer, rt);
 const dummyScene = new THREE.Scene(), dummyCam = new THREE.PerspectiveCamera();
 const renderPass = new RenderPass(dummyScene, dummyCam);
@@ -136,6 +140,7 @@ composer.addPass(bloom);
 composer.addPass(new OutputPass());
 composer.addPass(grade);
 
+composer.setSize(W, H);
 // ---------- timeline ----------
 const capEl = document.getElementById('cap');
 const fadeEl = document.getElementById('fade');
@@ -160,7 +165,7 @@ window.renderAt = (t) => {
   renderPass.scene = bokeh.scene = shot.scene;
   renderPass.camera = bokeh.camera = cam;
   const dof = r.dof || { focus: 3, aperture: 0, maxblur: 0 };
-  bokeh.enabled = dof.aperture > 0;
+  bokeh.enabled = dof.aperture > 0 && window.QUALITY.dof;
   bokeh.uniforms.focus.value = dof.focus;
   bokeh.uniforms.aperture.value = dof.aperture;
   bokeh.uniforms.maxblur.value = dof.maxblur ?? 0.012;
