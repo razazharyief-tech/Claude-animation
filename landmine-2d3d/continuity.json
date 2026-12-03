@@ -1,0 +1,16 @@
+{
+  "project": "Otto's Field",
+  "hybrid_lock": "characters: flat 2D canvas cards (src/chars2d.js), constant 10px ink outline, scene-light tint per lighting state, one contact-shadow decal; environment: full three.js 3D geometry, perspective, parallax, shadows, depth of field",
+  "characters": {
+    "OTTO": { "lock": "round off-white head, straw hat with red band, white bushy walrus moustache, grey bushy brows, green shirt with brown suspenders, brown boots, wooden walking stick", "colors": { "shirt": "#3f8f5c", "suspenders": "#7a4a24", "hat": "#e8c877", "band": "#b8322a" }, "states": [{ "from": "26.80", "change": "soot on face and shirt, no eyebrows, smoke wisps" }] },
+    "GOAT": { "lock": "white side-view goat, tan curved horns, small beard, stick legs" },
+    "SOLDIER": { "lock": "olive helmet with brim, olive shirt, brown belt, shovel" },
+    "DEMINER": { "lock": "blue helmet with raised visor, blue padded vest over dark shirt, yellow-disc metal detector" }
+  },
+  "sets": {
+    "FARM": "green meadow, dirt path along x, wooden fence at z=-3.2, red barn (back left) with grey roof, white farmhouse (back right), round low-poly trees, green hills",
+    "SECTION_FIELD": "12 m soil block cut at z=0: layered soil, pebbles, roots; rusty anti-tank mine (x2.2 scale) under the path; meadow only behind the cut"
+  },
+  "props": { "TRACTOR": "red, black tyres with yellow hubs, open cab roof, blue bow when new", "MINE": "rusty olive pressure mine, ribbed plate", "SIGN": "red downward triangle DANGER MINES with skull" },
+  "palette_arc": ["DAWN", "SEPIA", "DAY", "SPRING", "DAY", "DUSK", "SECTION", "SEPIA", "SECTION", "COOL", "SUNSET"]
+}

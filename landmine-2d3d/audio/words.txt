@@ -1,0 +1,18 @@
+For@0.00 eighty@0.28 years,@0.56 Otto@1.04 has@1.52 walked@1.68 across@1.92 the@2.24 same@2.40 field@2.64 every@3.04 morning,@3.20 and@3.84 there's@4.00 a@4.16 landmine@4.24 right@4.96 under@5.12 his@5.36 path.@5.52
+You@6.08 see,@6.24 soldiers@6.56 buried@7.04 hundreds@7.44 of@7.76 mines@7.92 here@8.40 during@8.56 the@8.80 war,@8.88 and@9.44 when@9.60 it@9.76 ended,@9.84 nobody@10.40 came@10.80 back@11.12 to@11.28 dig@11.36 them@11.60 up.@11.76
+Otto@12.00 knows@12.40 the@12.64 stories,@12.80 but@13.44 he@13.60 figures@13.68 that@14.08 after@14.32 eighty@14.64 years,@14.96 they've@15.44 rusted@15.68 into@16.16 harmless@16.32 junk.@16.80
+His@17.28 goat@17.52 grazes@17.76 out@18.24 there@18.40 every@18.64 spring@18.88 and@19.36 never@19.60 gets@19.76 a@20.00 scratch.@20.16
+So@20.72 when@20.88 Otto@20.96 finally@21.44 buys@21.76 a@22.08 tractor,@22.16 he@22.80 drives@22.96 it@23.28 straight@23.44 across.@23.76
+And@24.24 the@24.40 front@24.48 wheel@24.80 lands@25.28 on@25.60 the@25.76 roof@25.84 of@26.16 his@26.24 barn.@26.32
+Otto@26.80 is@27.20 fine.@27.28
+His@27.68 eyebrows@27.84 are@28.32 not.@28.48
+So@28.80 how@28.96 does@29.12 a@29.28 mine@29.36 that@29.68 ignored@29.76 him@30.24 for@30.40 eighty@30.64 years@30.88 suddenly@31.12 go@31.60 off?@31.84
+Well,@32.32 this@32.56 one@32.64 was@32.80 an@32.96 anti-tank@33.04 mine.@33.76
+It's@34.08 built@34.32 to@34.56 ignore@34.64 people@35.12 and@35.36 wait@35.52 for@35.84 something@36.00 heavy,@36.24 like@36.88 a@37.04 tank,@37.20 or@37.68 a@37.84 brand@38.00 new@38.32 tractor.@38.48
+The@39.04 explosive@39.20 inside@39.76 can@40.24 stay@40.40 deadly@40.64 for@41.04 decades.@41.20
+And@41.76 forget@41.92 the@42.16 movies.@42.56
+There's@42.96 no@43.20 click@43.36 and@43.68 no@43.84 time@44.08 to@44.24 step@44.40 back.@44.72
+The@45.20 plate@45.36 goes@45.68 down,@46.00 and@46.16 it@46.32 fires.@46.48
+Now@47.04 deminers@47.48 are@47.92 sweeping@48.00 Otto's@48.32 field,@48.88 and@49.44 some@49.52 of@49.68 the@49.76 mines@49.92 are@50.24 so@50.40 corroded@50.56 that@51.20 a@51.36 single@51.52 footstep@51.84 might@52.40 set@52.56 them@52.72 off.@52.88
+So@53.20 the@53.36 mine@53.52 that@53.76 let@53.92 Otto@54.08 walk@54.56 over@54.80 it@54.96 for@55.12 eighty@55.44 years@55.76 might@56.08 not@56.32 let@56.56 him@56.72 do@56.88 it@56.96 tomorrow.@57.12
+wrote audio/vo.words.json
