@@ -45,10 +45,16 @@ if (mode === 'stills') {
     await page.evaluate(t => window.renderAt(t), n / fps);
     const buf = await shot();
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-    if (n % 30 === 0) console.log(`frame ${n}/${n1} ${((Date.now() - T0) / (n - n0 + 1)).toFixed(0)} ms/frame`);
+    { // progress bar + ETA on every frame, mirrored to render-progress.json
+      const done = n - n0 + 1, total = n1 - n0, ms = (Date.now() - T0) / done, p = done / total;
+      const eta = Math.round(ms * (total - done) / 1000), bar = '█'.repeat(Math.round(p * 30)).padEnd(30, '░');
+      process.stderr.write(`\r[${bar}] ${(p * 100).toFixed(0).padStart(3)}%  ${done}/${total} frames  ${(ms / 1000).toFixed(1)} s/frame  ETA ${Math.floor(eta / 60)}m${String(eta % 60).padStart(2, '0')}s `);
+      fs.writeFileSync('render-progress.json', JSON.stringify({ percent: +(p * 100).toFixed(1), done, total, secPerFrame: +(ms / 1000).toFixed(2), etaSec: eta, out: a }));
+    }
   }
   ff.stdin.end();
   await new Promise(r => ff.on('close', r));
+  process.stderr.write('\n');
 }
 await browser.close();
 server.close();

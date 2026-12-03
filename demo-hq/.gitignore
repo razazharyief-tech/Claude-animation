@@ -2,3 +2,4 @@ node_modules
 *.mp4
 stills/
 audio/*.wav
+render-progress.json

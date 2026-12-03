@@ -3,3 +3,4 @@ node_modules
 stills/
 audio/*.wav
 assets
+render-progress.json
