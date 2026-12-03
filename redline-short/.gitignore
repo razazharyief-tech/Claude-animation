@@ -1,0 +1,10 @@
+node_modules
+*.mp4
+stills/
+audio/*.wav
+assets
+render-progress.json
+.parts/
+render-progress-*.json
+render.log
+audio/tts.log

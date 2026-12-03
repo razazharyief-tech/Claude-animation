@@ -1,0 +1,24 @@
+import { chromium } from 'playwright';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const ROOT = process.cwd(); const types = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2' };
+const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); fs.readFile(p, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': types[path.extname(p)] || 'application/octet-stream' }); r.end(d); }); }).listen(0);
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const pg = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+pg.on('pageerror', e => console.log('ERR', e.message));
+await pg.goto(`http://localhost:${srv.address().port}/index.html?render=1&scale=0.5&msaa=0&grass=1`); await pg.waitForFunction(() => window.renderAt && window.ready); await pg.evaluate(() => window.ready);
+const T = +(process.argv[2] || 5.6);
+const res = await pg.evaluate((T) => {
+  const { getShot, renderer, composer } = window.__dbg; const gl = renderer.getContext(); const px = new Uint8Array(4);
+  const time = () => { const t0 = performance.now(); window.renderAt(T); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); return Math.round(performance.now() - t0); };
+  time(); const out = { base: time() };
+  const idx = window.renderAt(T); const sc = getShot(idx).scene;
+  const toggle = (name, pred) => { const hid = []; sc.traverse(o => { if (o.visible && pred(o)) { o.visible = false; hid.push(o); } }); out[name] = time(); hid.forEach(o => (o.visible = true)); };
+  toggle('noInstanced', o => o.isInstancedMesh);
+  toggle('noBig', o => o.isMesh && o.geometry?.parameters?.width > 50);
+  toggle('noCards', o => o.isMesh && o.material?.map?.image?.width === 2000);
+  const bg = sc.background; sc.background = null; out.noBg = time(); sc.background = bg;
+  const sm = renderer.shadowMap.enabled; renderer.shadowMap.enabled = false; out.noShadow = time(); renderer.shadowMap.enabled = sm;
+  const env = sc.environment; sc.environment = null; out.noEnv = time(); sc.environment = env;
+  composer.passes.forEach((p, i) => { if (i > 0) { const e = p.enabled; p.enabled = false; out['noPass' + i] = time(); p.enabled = e; } });
+  return out;
+}, T);
+console.log(JSON.stringify(res)); await b.close(); srv.close();
