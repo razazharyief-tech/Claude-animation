@@ -1,0 +1,1717 @@
+{
+ "duration": 55.7,
+ "samples": {
+  "en.idle": {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "start": 7.6,
+   "end": 13.4,
+   "eq": {
+    "lp": 6000
+   }
+  },
+  "en.rev": {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "start": 3.2,
+   "end": 4.7,
+   "fade_out": 0.15
+  },
+  "en.revup": {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "start": 2.9,
+   "end": 4.0,
+   "glide": [
+    -2,
+    5
+   ],
+   "fade_out": 0.05
+  },
+  "en.top": {
+   "file": "audio/real/src/fs-361404_sportsbike-flyby.mp3",
+   "start": 6.1,
+   "end": 7.4,
+   "eq": {
+    "hp": 120
+   }
+  },
+  "en.limiter": {
+   "file": "audio/real/src/fs-361404_sportsbike-flyby.mp3",
+   "start": 6.1,
+   "end": 7.7,
+   "env": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.061111111111111116,
+     0
+    ],
+    [
+     0.06666666666666667,
+     -14
+    ],
+    [
+     0.10555555555555556,
+     -14
+    ],
+    [
+     0.1111111111111111,
+     0
+    ],
+    [
+     0.17222222222222222,
+     0
+    ],
+    [
+     0.17777777777777776,
+     -14
+    ],
+    [
+     0.21666666666666667,
+     -14
+    ],
+    [
+     0.2222222222222222,
+     0
+    ],
+    [
+     0.2833333333333333,
+     0
+    ],
+    [
+     0.28888888888888886,
+     -14
+    ],
+    [
+     0.3277777777777778,
+     -14
+    ],
+    [
+     0.3333333333333333,
+     0
+    ],
+    [
+     0.39444444444444443,
+     0
+    ],
+    [
+     0.39999999999999997,
+     -14
+    ],
+    [
+     0.4388888888888889,
+     -14
+    ],
+    [
+     0.4444444444444444,
+     0
+    ],
+    [
+     0.5055555555555555,
+     0
+    ],
+    [
+     0.5111111111111111,
+     -14
+    ],
+    [
+     0.5499999999999999,
+     -14
+    ],
+    [
+     0.5555555555555556,
+     0
+    ],
+    [
+     0.6166666666666667,
+     0
+    ],
+    [
+     0.6222222222222222,
+     -14
+    ],
+    [
+     0.6611111111111111,
+     -14
+    ],
+    [
+     0.6666666666666667,
+     0
+    ],
+    [
+     0.7277777777777779,
+     0
+    ],
+    [
+     0.7333333333333334,
+     -14
+    ],
+    [
+     0.7722222222222223,
+     -14
+    ],
+    [
+     0.7777777777777779,
+     0
+    ],
+    [
+     0.838888888888889,
+     0
+    ],
+    [
+     0.8444444444444446,
+     -14
+    ],
+    [
+     0.8833333333333334,
+     -14
+    ],
+    [
+     0.8888888888888891,
+     0
+    ],
+    [
+     0.9500000000000002,
+     0
+    ],
+    [
+     0.9555555555555557,
+     -14
+    ],
+    [
+     0.9944444444444446,
+     -14
+    ],
+    [
+     1.0000000000000002,
+     0
+    ],
+    [
+     1.0611111111111113,
+     0
+    ],
+    [
+     1.0666666666666669,
+     -14
+    ],
+    [
+     1.1055555555555558,
+     -14
+    ],
+    [
+     1.1111111111111114,
+     0
+    ],
+    [
+     1.1722222222222225,
+     0
+    ],
+    [
+     1.177777777777778,
+     -14
+    ],
+    [
+     1.216666666666667,
+     -14
+    ],
+    [
+     1.2222222222222225,
+     0
+    ],
+    [
+     1.2833333333333337,
+     0
+    ],
+    [
+     1.2888888888888892,
+     -14
+    ],
+    [
+     1.3277777777777782,
+     -14
+    ],
+    [
+     1.3333333333333337,
+     0
+    ],
+    [
+     1.3944444444444448,
+     0
+    ],
+    [
+     1.4000000000000004,
+     -14
+    ],
+    [
+     1.4388888888888893,
+     -14
+    ],
+    [
+     1.4444444444444449,
+     0
+    ],
+    [
+     1.505555555555556,
+     0
+    ],
+    [
+     1.5111111111111115,
+     -14
+    ],
+    [
+     1.5500000000000005,
+     -14
+    ],
+    [
+     1.555555555555556,
+     0
+    ],
+    [
+     1.6166666666666671,
+     0
+    ],
+    [
+     1.6222222222222227,
+     -14
+    ],
+    [
+     1.6611111111111116,
+     -14
+    ]
+   ],
+   "eq": {
+    "hp": 120
+   }
+  },
+  "en.limiter2": {
+   "file": "audio/real/src/fs-361404_sportsbike-flyby.mp3",
+   "start": 6.1,
+   "end": 7.7,
+   "env": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.06470588235294118,
+     0
+    ],
+    [
+     0.07058823529411765,
+     -16
+    ],
+    [
+     0.11176470588235293,
+     -16
+    ],
+    [
+     0.11764705882352941,
+     0
+    ],
+    [
+     0.1823529411764706,
+     0
+    ],
+    [
+     0.18823529411764706,
+     -16
+    ],
+    [
+     0.22941176470588234,
+     -16
+    ],
+    [
+     0.23529411764705882,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.3058823529411765,
+     -16
+    ],
+    [
+     0.34705882352941175,
+     -16
+    ],
+    [
+     0.3529411764705882,
+     0
+    ],
+    [
+     0.41764705882352937,
+     0
+    ],
+    [
+     0.4235294117647058,
+     -16
+    ],
+    [
+     0.46470588235294114,
+     -16
+    ],
+    [
+     0.47058823529411764,
+     0
+    ],
+    [
+     0.5352941176470588,
+     0
+    ],
+    [
+     0.5411764705882353,
+     -16
+    ],
+    [
+     0.5823529411764705,
+     -16
+    ],
+    [
+     0.5882352941176471,
+     0
+    ],
+    [
+     0.6529411764705882,
+     0
+    ],
+    [
+     0.6588235294117647,
+     -16
+    ],
+    [
+     0.7,
+     -16
+    ],
+    [
+     0.7058823529411765,
+     0
+    ],
+    [
+     0.7705882352941177,
+     0
+    ],
+    [
+     0.7764705882352941,
+     -16
+    ],
+    [
+     0.8176470588235294,
+     -16
+    ],
+    [
+     0.823529411764706,
+     0
+    ],
+    [
+     0.8882352941176471,
+     0
+    ],
+    [
+     0.8941176470588236,
+     -16
+    ],
+    [
+     0.9352941176470588,
+     -16
+    ],
+    [
+     0.9411764705882354,
+     0
+    ],
+    [
+     1.0058823529411767,
+     0
+    ],
+    [
+     1.0117647058823531,
+     -16
+    ],
+    [
+     1.0529411764705883,
+     -16
+    ],
+    [
+     1.0588235294117647,
+     0
+    ],
+    [
+     1.1235294117647059,
+     0
+    ],
+    [
+     1.1294117647058823,
+     -16
+    ],
+    [
+     1.1705882352941177,
+     -16
+    ],
+    [
+     1.1764705882352942,
+     0
+    ],
+    [
+     1.2411764705882353,
+     0
+    ],
+    [
+     1.2470588235294118,
+     -16
+    ],
+    [
+     1.2882352941176471,
+     -16
+    ],
+    [
+     1.2941176470588236,
+     0
+    ],
+    [
+     1.3588235294117648,
+     0
+    ],
+    [
+     1.3647058823529412,
+     -16
+    ],
+    [
+     1.4058823529411766,
+     -16
+    ],
+    [
+     1.411764705882353,
+     0
+    ],
+    [
+     1.4764705882352942,
+     0
+    ],
+    [
+     1.4823529411764707,
+     -16
+    ],
+    [
+     1.523529411764706,
+     -16
+    ],
+    [
+     1.5294117647058825,
+     0
+    ],
+    [
+     1.5941176470588236,
+     0
+    ],
+    [
+     1.6,
+     -16
+    ],
+    [
+     1.6411764705882355,
+     -16
+    ]
+   ],
+   "eq": {
+    "hp": 120
+   }
+  },
+  "en.launch": {
+   "file": "audio/real/src/fs-368214_motorcycle-passing-by-yamaha-mt-03-8.mp3",
+   "start": 3.4,
+   "end": 5.75,
+   "fade_out": 0.12
+  },
+  "en.cruise": {
+   "file": "audio/real/src/fs-368214_motorcycle-passing-by-yamaha-mt-03-8.mp3",
+   "start": 0.2,
+   "end": 1.2,
+   "eq": {
+    "lp": 3500
+   }
+  },
+  "en.fast": {
+   "file": "audio/real/src/fs-368214_motorcycle-passing-by-yamaha-mt-03-8.mp3",
+   "start": 4.4,
+   "end": 6.6,
+   "fade_out": 0.3
+  },
+  "en.scream": {
+   "file": "audio/real/src/fs-361403_sportsbike-flyby.mp3",
+   "start": 5.15,
+   "end": 6.25,
+   "eq": {
+    "hp": 120
+   },
+   "fade_out": 0.06
+  },
+  "en.strain": {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "start": 2.6,
+   "end": 4.75,
+   "glide": [
+    0,
+    4
+   ],
+   "fade_out": 0.02
+  },
+  "fx.keys": {
+   "file": "audio/real/src/fs-390324_keys-jingling.mp3",
+   "start": 0.0,
+   "end": 1.3,
+   "fade_out": 0.2
+  },
+  "fx.visor": {
+   "file": "audio/real/src/fs-448393_satisfying-plastic-handle-unlock.mp3",
+   "start": 0.3,
+   "end": 0.75,
+   "mono": true
+  },
+  "fx.pop1": {
+   "file": "audio/real/src/fs-97978_pop-aif.mp3",
+   "start": 0.0,
+   "end": 0.32,
+   "mono": true
+  },
+  "fx.pop2": {
+   "file": "audio/real/src/fs-97978_pop-aif.mp3",
+   "start": 0.72,
+   "end": 1.05,
+   "mono": true
+  },
+  "fx.pop3": {
+   "file": "audio/real/src/fs-97978_pop-aif.mp3",
+   "start": 1.48,
+   "end": 1.8,
+   "mono": true
+  },
+  "fx.swipe": {
+   "file": "audio/real/src/fs-60007_swipe-whoosh.mp3",
+   "start": 0.0,
+   "end": 0.45
+  },
+  "fx.swosh": {
+   "file": "audio/real/src/fs-60026_swosh-swoosh-whoosh-air-sound-free-high-.mp3",
+   "start": 0.0,
+   "end": 0.49
+  },
+  "fx.deep": {
+   "file": "audio/real/src/fs-351256_deep-whoosh-1.mp3",
+   "start": 0.15,
+   "end": 1.9,
+   "fade_out": 0.4
+  },
+  "fx.slam": {
+   "file": "audio/real/src/fs-446128_metal-clank-4.mp3",
+   "start": 0.0,
+   "end": 0.5,
+   "pitch": -7,
+   "norm_peak_db": -3
+  },
+  "fx.seal": {
+   "file": "audio/real/src/fs-446128_metal-clank-4.mp3",
+   "start": 0.0,
+   "end": 0.5,
+   "pitch": -14,
+   "eq": {
+    "lp": 2500
+   },
+   "norm_peak_db": -6
+  },
+  "fx.scrape0": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 0.0,
+   "end": 0.45,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape1": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 1.22,
+   "end": 1.67,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape2": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 2.22,
+   "end": 2.6700000000000004,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape3": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 3.22,
+   "end": 3.6700000000000004,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape4": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 4.22,
+   "end": 4.67,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape5": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 5.47,
+   "end": 5.92,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.scrape6": {
+   "file": "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+   "start": 6.72,
+   "end": 7.17,
+   "eq": {
+    "hp": 400
+   },
+   "fade_out": 0.08
+  },
+  "fx.crush": {
+   "file": "audio/real/src/fs-387349_powerful-crush.mp3",
+   "start": 0.2,
+   "end": 1.4,
+   "fade_out": 0.3,
+   "norm_peak_db": -1
+  },
+  "fx.can": {
+   "file": "audio/real/src/fs-157300_crushed-can-wav.mp3",
+   "start": 0.45,
+   "end": 1.6,
+   "fade_out": 0.25
+  },
+  "fx.clank": {
+   "file": "audio/real/src/fs-446128_metal-clank-4.mp3",
+   "start": 0.0,
+   "end": 0.5,
+   "pitch": -3,
+   "norm_peak_db": -1
+  },
+  "fx.clanks": {
+   "file": "audio/real/src/fs-486295_r27-37-metal-clanks-and-hits-wav.mp3",
+   "start": 6.9,
+   "end": 7.9,
+   "norm_peak_db": -4,
+   "fade_out": 0.2
+  },
+  "fx.hiss": {
+   "file": "audio/real/src/fs-479293_r18-50-air-hisses-in-waves-wav.mp3",
+   "start": 0.3,
+   "end": 2.0,
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  "fx.match": {
+   "file": "audio/real/src/fs-237406_match-sizzle-03.mp3",
+   "start": 0.0,
+   "end": 1.0,
+   "fade_out": 0.25
+  },
+  "fx.cough1": {
+   "file": "audio/real/src/fs-457972_cough.mp3",
+   "start": 0.0,
+   "end": 0.7,
+   "mono": true,
+   "fade_out": 0.08
+  },
+  "fx.cough2": {
+   "file": "audio/real/src/fs-457972_cough.mp3",
+   "start": 2.0,
+   "end": 2.85,
+   "mono": true,
+   "fade_out": 0.1
+  },
+  "fx.bell": {
+   "file": "audio/real/src/fs-431320_bicycle-bell-ringing.mp3",
+   "start": 0.0,
+   "end": 1.5,
+   "fade_out": 0.3
+  },
+  "fx.skid": {
+   "file": "audio/real/src/fs-71737_chrysler-lhs-tire-squeal-02-04-25-2009-w.mp3",
+   "start": 3.85,
+   "end": 5.3,
+   "fade_out": 0.15
+  },
+  "fx.chirp": {
+   "file": "audio/real/src/fs-71737_chrysler-lhs-tire-squeal-02-04-25-2009-w.mp3",
+   "start": 4.0,
+   "end": 4.35,
+   "fade_out": 0.08
+  },
+  "fx.pour": {
+   "file": "audio/real/src/fs-699231_pouring-oil-wav.mp3",
+   "start": 2.0,
+   "end": 4.7,
+   "fade_in": 0.1,
+   "fade_out": 0.4
+  },
+  "fx.glimmer": {
+   "file": "audio/real/src/fs-521873_glimmer-wav.mp3",
+   "start": 0.0,
+   "end": 3.0,
+   "fade_out": 0.6,
+   "norm_peak_db": -6
+  },
+  "fx.glitter": {
+   "file": "audio/real/src/fs-614867_jewel-glitter-wav.mp3",
+   "start": 13.5,
+   "end": 16.2,
+   "fade_in": 0.2,
+   "fade_out": 0.6,
+   "norm_peak_db": -6
+  }
+ },
+ "place": [
+  {
+   "sample": "en.rev",
+   "at": 0.8,
+   "gain_db": -10,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.swipe",
+   "at": 1.9,
+   "gain_db": -8,
+   "align": "peak"
+  },
+  {
+   "sample": "en.revup",
+   "at": 1.95,
+   "gain_db": -5,
+   "align": "start"
+  },
+  {
+   "sample": "en.limiter",
+   "at": 2.72,
+   "gain_db": -6,
+   "align": "start"
+  },
+  {
+   "sample": "fx.keys",
+   "at": 4.85,
+   "gain_db": -8,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.pop1",
+   "at": 7.76,
+   "gain_db": -6,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.pop2",
+   "at": 8.72,
+   "gain_db": -6,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.visor",
+   "at": 10.98,
+   "gain_db": -3,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.chirp",
+   "at": 11.56,
+   "gain_db": -10,
+   "align": "attack"
+  },
+  {
+   "sample": "en.launch",
+   "at": 11.52,
+   "gain_db": -10,
+   "align": "start"
+  },
+  {
+   "sample": "fx.swosh",
+   "at": 11.6,
+   "gain_db": -10,
+   "align": "peak"
+  },
+  {
+   "sample": "en.top",
+   "at": 13.52,
+   "gain_db": -9,
+   "align": "start"
+  },
+  {
+   "sample": "fx.slam",
+   "at": 14.16,
+   "gain_db": -6,
+   "align": "attack"
+  },
+  {
+   "sample": "en.limiter2",
+   "at": 14.55,
+   "gain_db": -8,
+   "align": "start"
+  },
+  {
+   "sample": "fx.deep",
+   "at": 15.2,
+   "gain_db": -6,
+   "align": "peak"
+  },
+  {
+   "sample": "fx.glimmer",
+   "at": 17.3,
+   "gain_db": -12,
+   "align": "start"
+  },
+  {
+   "sample": "fx.deep",
+   "at": 18.3,
+   "gain_db": -8,
+   "align": "peak"
+  },
+  {
+   "sample": "fx.glimmer",
+   "at": 20.12,
+   "gain_db": -13,
+   "align": "start"
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 21.75,
+   "gain_db": -12,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 22.95,
+   "gain_db": -13,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 23.6,
+   "gain_db": -16,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.seal",
+   "at": 23.85,
+   "gain_db": -8,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.glitter",
+   "at": 25.5,
+   "gain_db": -10,
+   "align": "start"
+  },
+  {
+   "sample": "fx.glimmer",
+   "at": 26.0,
+   "gain_db": -10,
+   "align": "start"
+  },
+  {
+   "sample": "en.scream",
+   "at": 27.12,
+   "gain_db": -6,
+   "align": "start"
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 28.12,
+   "gain_db": -20.0,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 28.27,
+   "gain_db": -19.8,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 28.42,
+   "gain_db": -19.5,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 28.57,
+   "gain_db": -19.3,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 28.72,
+   "gain_db": -19.0,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 28.87,
+   "gain_db": -18.8,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 29.02,
+   "gain_db": -18.5,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 29.17,
+   "gain_db": -18.3,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 29.32,
+   "gain_db": -18.1,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 29.47,
+   "gain_db": -17.8,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 29.62,
+   "gain_db": -17.6,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 29.77,
+   "gain_db": -17.3,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 29.92,
+   "gain_db": -17.1,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 30.07,
+   "gain_db": -16.9,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 30.22,
+   "gain_db": -16.6,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 30.37,
+   "gain_db": -16.4,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 30.52,
+   "gain_db": -16.1,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 30.67,
+   "gain_db": -15.9,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 30.82,
+   "gain_db": -15.6,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 30.97,
+   "gain_db": -15.4,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 31.12,
+   "gain_db": -15.2,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 31.27,
+   "gain_db": -14.9,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 31.42,
+   "gain_db": -14.7,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 31.57,
+   "gain_db": -14.4,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 31.72,
+   "gain_db": -14.2,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 31.87,
+   "gain_db": -14.0,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 32.02,
+   "gain_db": -13.7,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 32.17,
+   "gain_db": -13.5,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 32.32,
+   "gain_db": -13.2,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 32.47,
+   "gain_db": -13.0,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 32.62,
+   "gain_db": -12.7,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 32.77,
+   "gain_db": -12.5,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 32.92,
+   "gain_db": -12.3,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 33.07,
+   "gain_db": -12.0,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 33.22,
+   "gain_db": -11.8,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape0",
+   "at": 33.37,
+   "gain_db": -11.5,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape1",
+   "at": 33.52,
+   "gain_db": -11.3,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.scrape2",
+   "at": 33.67,
+   "gain_db": -11.0,
+   "align": "attack",
+   "pitch": 1.0
+  },
+  {
+   "sample": "fx.scrape3",
+   "at": 33.82,
+   "gain_db": -10.8,
+   "align": "attack",
+   "pitch": -0.5
+  },
+  {
+   "sample": "fx.scrape4",
+   "at": 33.97,
+   "gain_db": -10.6,
+   "align": "attack",
+   "pitch": 0.5
+  },
+  {
+   "sample": "fx.scrape5",
+   "at": 34.12,
+   "gain_db": -10.3,
+   "align": "attack",
+   "pitch": -1.0
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 34.27,
+   "gain_db": -10.1,
+   "align": "attack",
+   "pitch": 0.0
+  },
+  {
+   "sample": "fx.crush",
+   "at": 33.68,
+   "gain_db": -5,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.can",
+   "at": 33.75,
+   "gain_db": -8,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.glitter",
+   "at": 33.75,
+   "gain_db": -14,
+   "align": "start"
+  },
+  {
+   "sample": "en.limiter",
+   "at": 34.4,
+   "gain_db": -7,
+   "align": "start"
+  },
+  {
+   "sample": "fx.swipe",
+   "at": 36.0,
+   "gain_db": -10,
+   "align": "peak"
+  },
+  {
+   "sample": "en.fast",
+   "at": 36.75,
+   "gain_db": -11,
+   "align": "peak"
+  },
+  {
+   "sample": "fx.pop3",
+   "at": 37.9,
+   "gain_db": -6,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.hiss",
+   "at": 41.12,
+   "gain_db": -11,
+   "align": "start"
+  },
+  {
+   "sample": "fx.match",
+   "at": 42.64,
+   "gain_db": -9,
+   "align": "start"
+  },
+  {
+   "sample": "fx.cough1",
+   "at": 43.75,
+   "gain_db": -9,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.cough2",
+   "at": 44.15,
+   "gain_db": -14,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.bell",
+   "at": 45.4,
+   "gain_db": -5,
+   "align": "attack"
+  },
+  {
+   "sample": "en.strain",
+   "at": 46.56,
+   "gain_db": -12,
+   "align": "start"
+  },
+  {
+   "sample": "fx.scrape6",
+   "at": 48.66,
+   "gain_db": -6,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.clank",
+   "at": 48.72,
+   "gain_db": -4,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.clanks",
+   "at": 48.8,
+   "gain_db": -10,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.skid",
+   "at": 49.92,
+   "gain_db": 0,
+   "align": "attack"
+  },
+  {
+   "sample": "fx.pour",
+   "at": 51.3,
+   "gain_db": -7,
+   "align": "start"
+  },
+  {
+   "sample": "fx.glitter",
+   "at": 53.6,
+   "gain_db": -5,
+   "align": "start"
+  },
+  {
+   "sample": "fx.glimmer",
+   "at": 54.7,
+   "gain_db": -8,
+   "align": "start"
+  }
+ ],
+ "ambience": [
+  {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "src_start": 7.6,
+   "src_end": 13.4,
+   "at": 0.0,
+   "until": 1.95,
+   "gain_db": -6,
+   "fade_in": 0.01,
+   "fade_out": 0.06,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "src_start": 7.6,
+   "src_end": 13.4,
+   "at": 3.76,
+   "until": 11.52,
+   "gain_db": -17,
+   "fade_in": 0.02,
+   "fade_out": 0.05,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "src_start": 7.6,
+   "src_end": 13.4,
+   "at": 15.2,
+   "until": 18.3,
+   "gain_db": -12,
+   "fade_in": 0.2,
+   "fade_out": 0.1,
+   "bus": "sfx",
+   "pitch": -5,
+   "eq": {
+    "lp": 1600
+   }
+  },
+  {
+   "file": "audio/real/src/fs-368214_motorcycle-passing-by-yamaha-mt-03-8.mp3",
+   "src_start": 0.2,
+   "src_end": 1.8,
+   "at": 24.64,
+   "until": 25.44,
+   "gain_db": -8,
+   "fade_in": 0.02,
+   "fade_out": 0.05,
+   "bus": "sfx",
+   "eq": {
+    "lp": 3500
+   }
+  },
+  {
+   "file": "audio/real/src/fs-361404_sportsbike-flyby.mp3",
+   "src_start": 6.2,
+   "src_end": 7.0,
+   "at": 28.08,
+   "until": 34.4,
+   "gain_db": -18,
+   "fade_in": 0.15,
+   "fade_out": 0.05,
+   "bus": "sfx",
+   "eq": {
+    "hp": 150,
+    "lp": 2600
+   }
+  },
+  {
+   "file": "audio/real/src/fs-353124_frying-pan-sizzle.mp3",
+   "src_start": 2.0,
+   "src_end": 9.0,
+   "at": 31.04,
+   "until": 34.4,
+   "gain_db": -10,
+   "fade_in": 1.4,
+   "fade_out": 0.05,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+   "src_start": 7.6,
+   "src_end": 13.4,
+   "at": 37.68,
+   "until": 39.12,
+   "gain_db": -18,
+   "fade_in": 0.05,
+   "fade_out": 0.05,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fs-119455_motorbike-idling-wav.mp3",
+   "src_start": 1.0,
+   "src_end": 18.0,
+   "at": 39.12,
+   "until": 43.52,
+   "gain_db": -15,
+   "fade_in": 0.05,
+   "fade_out": 0.05,
+   "bus": "sfx",
+   "pitch": -3,
+   "eq": {
+    "lp": 3000
+   }
+  },
+  {
+   "file": "audio/real/src/fs-107228_triumph-start-and-idle-wav.mp3",
+   "src_start": 14.0,
+   "src_end": 22.0,
+   "at": 43.52,
+   "until": 46.56,
+   "gain_db": -12,
+   "fade_in": 0.05,
+   "fade_out": 0.05,
+   "bus": "sfx",
+   "eq": {
+    "lp": 2200
+   }
+  },
+  {
+   "file": "audio/real/src/fs-353124_frying-pan-sizzle.mp3",
+   "src_start": 2.0,
+   "src_end": 6.0,
+   "at": 46.7,
+   "until": 48.72,
+   "gain_db": -14,
+   "fade_in": 0.8,
+   "fade_out": 0.05,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 0.0,
+   "until": 15.2,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 24.64,
+   "until": 25.44,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 27.12,
+   "until": 28.08,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 34.4,
+   "until": 39.12,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 43.52,
+   "until": 46.56,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+   "src_start": 9.0,
+   "src_end": 40.0,
+   "at": 49.92,
+   "until": 51.2,
+   "gain_db": 4,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "hp": 250
+   }
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 15.2,
+   "until": 18.3,
+   "gain_db": -2,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb"
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 39.12,
+   "until": 43.52,
+   "gain_db": -2,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb"
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 46.56,
+   "until": 49.92,
+   "gain_db": -2,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb"
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 51.2,
+   "until": 55.7,
+   "gain_db": -2,
+   "fade_in": 0.03,
+   "fade_out": 0.05,
+   "bus": "amb"
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 18.3,
+   "until": 24.64,
+   "gain_db": -12,
+   "fade_in": 0.2,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "lp": 900
+   }
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 25.44,
+   "until": 27.12,
+   "gain_db": -12,
+   "fade_in": 0.2,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "lp": 900
+   }
+  },
+  {
+   "file": "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+   "src_start": 1.0,
+   "src_end": 36.0,
+   "at": 28.08,
+   "until": 34.4,
+   "gain_db": -12,
+   "fade_in": 0.2,
+   "fade_out": 0.05,
+   "bus": "amb",
+   "eq": {
+    "lp": 900
+   }
+  }
+ ],
+ "music": {
+  "file": "audio/real/src/fs-233699_acid-jazz-loop-music-bed.mp3",
+  "gain_db": 0,
+  "segments": [
+   {
+    "label": "groove under the setup",
+    "src_from": 3.4285714285714284,
+    "src_to": 20.57142857142857,
+    "at": 0.0,
+    "until": 15.25,
+    "fade_in": 0.01,
+    "fade_out": 0.25
+   },
+   {
+    "label": "bass only under the mechanism",
+    "src_from": 0.0,
+    "src_to": 3.4285714285714284,
+    "at": 18.3,
+    "until": 27.1,
+    "fade_in": 0.3,
+    "fade_out": 0.1
+   },
+   {
+    "label": "groove back for \"feels totally fine\"",
+    "src_from": 3.4285714285714284,
+    "src_to": 20.57142857142857,
+    "at": 36.0,
+    "until": 37.7,
+    "fade_in": 0.01,
+    "fade_out": 0.15
+   },
+   {
+    "label": "bass only under the consequences",
+    "src_from": 0.0,
+    "src_to": 3.4285714285714284,
+    "at": 39.12,
+    "until": 46.6,
+    "fade_in": 0.2,
+    "fade_out": 0.1
+   },
+   {
+    "label": "groove into the payoff, rings out",
+    "src_from": 3.4285714285714284,
+    "src_to": 20.57142857142857,
+    "at": 51.2,
+    "until": 55.7,
+    "fade_in": 0.01,
+    "fade_out": 0.6
+   }
+  ]
+ },
+ "buses": {
+  "sfx": {
+   "gain_db": -8
+  },
+  "amb": {
+   "gain_db": -12
+  },
+  "music": {
+   "gain_db": -14
+  }
+ },
+ "voice": {
+  "file": "audio/vo.wav",
+  "gain_db": -1,
+  "duck": {
+   "music": -8,
+   "sfx": -6,
+   "amb": -4
+  }
+ }
+}

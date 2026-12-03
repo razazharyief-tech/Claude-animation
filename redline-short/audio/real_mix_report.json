@@ -1,0 +1,475 @@
+{
+ "placements": [
+  {
+   "t": 0.8,
+   "sample": "en.rev",
+   "gain_db": -10
+  },
+  {
+   "t": 1.9,
+   "sample": "fx.swipe",
+   "gain_db": -8
+  },
+  {
+   "t": 1.95,
+   "sample": "en.revup",
+   "gain_db": -5
+  },
+  {
+   "t": 2.72,
+   "sample": "en.limiter",
+   "gain_db": -6
+  },
+  {
+   "t": 4.85,
+   "sample": "fx.keys",
+   "gain_db": -8
+  },
+  {
+   "t": 7.76,
+   "sample": "fx.pop1",
+   "gain_db": -6
+  },
+  {
+   "t": 8.72,
+   "sample": "fx.pop2",
+   "gain_db": -6
+  },
+  {
+   "t": 10.98,
+   "sample": "fx.visor",
+   "gain_db": -3
+  },
+  {
+   "t": 11.56,
+   "sample": "fx.chirp",
+   "gain_db": -10
+  },
+  {
+   "t": 11.52,
+   "sample": "en.launch",
+   "gain_db": -10
+  },
+  {
+   "t": 11.6,
+   "sample": "fx.swosh",
+   "gain_db": -10
+  },
+  {
+   "t": 13.52,
+   "sample": "en.top",
+   "gain_db": -9
+  },
+  {
+   "t": 14.16,
+   "sample": "fx.slam",
+   "gain_db": -6
+  },
+  {
+   "t": 14.55,
+   "sample": "en.limiter2",
+   "gain_db": -8
+  },
+  {
+   "t": 15.2,
+   "sample": "fx.deep",
+   "gain_db": -6
+  },
+  {
+   "t": 17.3,
+   "sample": "fx.glimmer",
+   "gain_db": -12
+  },
+  {
+   "t": 18.3,
+   "sample": "fx.deep",
+   "gain_db": -8
+  },
+  {
+   "t": 20.12,
+   "sample": "fx.glimmer",
+   "gain_db": -13
+  },
+  {
+   "t": 21.75,
+   "sample": "fx.scrape1",
+   "gain_db": -12
+  },
+  {
+   "t": 22.95,
+   "sample": "fx.scrape3",
+   "gain_db": -13
+  },
+  {
+   "t": 23.6,
+   "sample": "fx.scrape5",
+   "gain_db": -16
+  },
+  {
+   "t": 23.85,
+   "sample": "fx.seal",
+   "gain_db": -8
+  },
+  {
+   "t": 25.5,
+   "sample": "fx.glitter",
+   "gain_db": -10
+  },
+  {
+   "t": 26.0,
+   "sample": "fx.glimmer",
+   "gain_db": -10
+  },
+  {
+   "t": 27.12,
+   "sample": "en.scream",
+   "gain_db": -6
+  },
+  {
+   "t": 28.12,
+   "sample": "fx.scrape0",
+   "gain_db": -20.0
+  },
+  {
+   "t": 28.27,
+   "sample": "fx.scrape1",
+   "gain_db": -19.8
+  },
+  {
+   "t": 28.42,
+   "sample": "fx.scrape2",
+   "gain_db": -19.5
+  },
+  {
+   "t": 28.57,
+   "sample": "fx.scrape3",
+   "gain_db": -19.3
+  },
+  {
+   "t": 28.72,
+   "sample": "fx.scrape4",
+   "gain_db": -19.0
+  },
+  {
+   "t": 28.87,
+   "sample": "fx.scrape5",
+   "gain_db": -18.8
+  },
+  {
+   "t": 29.02,
+   "sample": "fx.scrape6",
+   "gain_db": -18.5
+  },
+  {
+   "t": 29.17,
+   "sample": "fx.scrape0",
+   "gain_db": -18.3
+  },
+  {
+   "t": 29.32,
+   "sample": "fx.scrape1",
+   "gain_db": -18.1
+  },
+  {
+   "t": 29.47,
+   "sample": "fx.scrape2",
+   "gain_db": -17.8
+  },
+  {
+   "t": 29.62,
+   "sample": "fx.scrape3",
+   "gain_db": -17.6
+  },
+  {
+   "t": 29.77,
+   "sample": "fx.scrape4",
+   "gain_db": -17.3
+  },
+  {
+   "t": 29.92,
+   "sample": "fx.scrape5",
+   "gain_db": -17.1
+  },
+  {
+   "t": 30.07,
+   "sample": "fx.scrape6",
+   "gain_db": -16.9
+  },
+  {
+   "t": 30.22,
+   "sample": "fx.scrape0",
+   "gain_db": -16.6
+  },
+  {
+   "t": 30.37,
+   "sample": "fx.scrape1",
+   "gain_db": -16.4
+  },
+  {
+   "t": 30.52,
+   "sample": "fx.scrape2",
+   "gain_db": -16.1
+  },
+  {
+   "t": 30.67,
+   "sample": "fx.scrape3",
+   "gain_db": -15.9
+  },
+  {
+   "t": 30.82,
+   "sample": "fx.scrape4",
+   "gain_db": -15.6
+  },
+  {
+   "t": 30.97,
+   "sample": "fx.scrape5",
+   "gain_db": -15.4
+  },
+  {
+   "t": 31.12,
+   "sample": "fx.scrape6",
+   "gain_db": -15.2
+  },
+  {
+   "t": 31.27,
+   "sample": "fx.scrape0",
+   "gain_db": -14.9
+  },
+  {
+   "t": 31.42,
+   "sample": "fx.scrape1",
+   "gain_db": -14.7
+  },
+  {
+   "t": 31.57,
+   "sample": "fx.scrape2",
+   "gain_db": -14.4
+  },
+  {
+   "t": 31.72,
+   "sample": "fx.scrape3",
+   "gain_db": -14.2
+  },
+  {
+   "t": 31.87,
+   "sample": "fx.scrape4",
+   "gain_db": -14.0
+  },
+  {
+   "t": 32.02,
+   "sample": "fx.scrape5",
+   "gain_db": -13.7
+  },
+  {
+   "t": 32.17,
+   "sample": "fx.scrape6",
+   "gain_db": -13.5
+  },
+  {
+   "t": 32.32,
+   "sample": "fx.scrape0",
+   "gain_db": -13.2
+  },
+  {
+   "t": 32.47,
+   "sample": "fx.scrape1",
+   "gain_db": -13.0
+  },
+  {
+   "t": 32.62,
+   "sample": "fx.scrape2",
+   "gain_db": -12.7
+  },
+  {
+   "t": 32.77,
+   "sample": "fx.scrape3",
+   "gain_db": -12.5
+  },
+  {
+   "t": 32.92,
+   "sample": "fx.scrape4",
+   "gain_db": -12.3
+  },
+  {
+   "t": 33.07,
+   "sample": "fx.scrape5",
+   "gain_db": -12.0
+  },
+  {
+   "t": 33.22,
+   "sample": "fx.scrape6",
+   "gain_db": -11.8
+  },
+  {
+   "t": 33.37,
+   "sample": "fx.scrape0",
+   "gain_db": -11.5
+  },
+  {
+   "t": 33.52,
+   "sample": "fx.scrape1",
+   "gain_db": -11.3
+  },
+  {
+   "t": 33.67,
+   "sample": "fx.scrape2",
+   "gain_db": -11.0
+  },
+  {
+   "t": 33.82,
+   "sample": "fx.scrape3",
+   "gain_db": -10.8
+  },
+  {
+   "t": 33.97,
+   "sample": "fx.scrape4",
+   "gain_db": -10.6
+  },
+  {
+   "t": 34.12,
+   "sample": "fx.scrape5",
+   "gain_db": -10.3
+  },
+  {
+   "t": 34.27,
+   "sample": "fx.scrape6",
+   "gain_db": -10.1
+  },
+  {
+   "t": 33.68,
+   "sample": "fx.crush",
+   "gain_db": -5
+  },
+  {
+   "t": 33.75,
+   "sample": "fx.can",
+   "gain_db": -8
+  },
+  {
+   "t": 33.75,
+   "sample": "fx.glitter",
+   "gain_db": -14
+  },
+  {
+   "t": 34.4,
+   "sample": "en.limiter",
+   "gain_db": -7
+  },
+  {
+   "t": 36.0,
+   "sample": "fx.swipe",
+   "gain_db": -10
+  },
+  {
+   "t": 36.75,
+   "sample": "en.fast",
+   "gain_db": -11
+  },
+  {
+   "t": 37.9,
+   "sample": "fx.pop3",
+   "gain_db": -6
+  },
+  {
+   "t": 41.12,
+   "sample": "fx.hiss",
+   "gain_db": -11
+  },
+  {
+   "t": 42.64,
+   "sample": "fx.match",
+   "gain_db": -9
+  },
+  {
+   "t": 43.75,
+   "sample": "fx.cough1",
+   "gain_db": -9
+  },
+  {
+   "t": 44.15,
+   "sample": "fx.cough2",
+   "gain_db": -14
+  },
+  {
+   "t": 45.4,
+   "sample": "fx.bell",
+   "gain_db": -5
+  },
+  {
+   "t": 46.56,
+   "sample": "en.strain",
+   "gain_db": -12
+  },
+  {
+   "t": 48.66,
+   "sample": "fx.scrape6",
+   "gain_db": -6
+  },
+  {
+   "t": 48.72,
+   "sample": "fx.clank",
+   "gain_db": -4
+  },
+  {
+   "t": 48.8,
+   "sample": "fx.clanks",
+   "gain_db": -10
+  },
+  {
+   "t": 49.92,
+   "sample": "fx.skid",
+   "gain_db": 0
+  },
+  {
+   "t": 51.3,
+   "sample": "fx.pour",
+   "gain_db": -7
+  },
+  {
+   "t": 53.6,
+   "sample": "fx.glitter",
+   "gain_db": -5
+  },
+  {
+   "t": 54.7,
+   "sample": "fx.glimmer",
+   "gain_db": -8
+  }
+ ],
+ "files_used": [
+  "audio/real/src/fs-107228_triumph-start-and-idle-wav.mp3",
+  "audio/real/src/fs-119455_motorbike-idling-wav.mp3",
+  "audio/real/src/fs-157300_crushed-can-wav.mp3",
+  "audio/real/src/fs-202809_motorcycle-kickstart-and-rev.mp3",
+  "audio/real/src/fs-233699_acid-jazz-loop-music-bed.mp3",
+  "audio/real/src/fs-237406_match-sizzle-03.mp3",
+  "audio/real/src/fs-351256_deep-whoosh-1.mp3",
+  "audio/real/src/fs-353124_frying-pan-sizzle.mp3",
+  "audio/real/src/fs-361403_sportsbike-flyby.mp3",
+  "audio/real/src/fs-361404_sportsbike-flyby.mp3",
+  "audio/real/src/fs-368214_motorcycle-passing-by-yamaha-mt-03-8.mp3",
+  "audio/real/src/fs-387349_powerful-crush.mp3",
+  "audio/real/src/fs-390324_keys-jingling.mp3",
+  "audio/real/src/fs-431320_bicycle-bell-ringing.mp3",
+  "audio/real/src/fs-446128_metal-clank-4.mp3",
+  "audio/real/src/fs-448393_satisfying-plastic-handle-unlock.mp3",
+  "audio/real/src/fs-451173_room-tone-garage-full-of-junk-with-heavy.mp3",
+  "audio/real/src/fs-457972_cough.mp3",
+  "audio/real/src/fs-479293_r18-50-air-hisses-in-waves-wav.mp3",
+  "audio/real/src/fs-486295_r27-37-metal-clanks-and-hits-wav.mp3",
+  "audio/real/src/fs-521873_glimmer-wav.mp3",
+  "audio/real/src/fs-52199_metal-scraping-metal-wav.mp3",
+  "audio/real/src/fs-60007_swipe-whoosh.mp3",
+  "audio/real/src/fs-60026_swosh-swoosh-whoosh-air-sound-free-high-.mp3",
+  "audio/real/src/fs-607925_tree-bird-ambience.mp3",
+  "audio/real/src/fs-614867_jewel-glitter-wav.mp3",
+  "audio/real/src/fs-699231_pouring-oil-wav.mp3",
+  "audio/real/src/fs-71737_chrysler-lhs-tire-squeal-02-04-25-2009-w.mp3",
+  "audio/real/src/fs-97978_pop-aif.mp3"
+ ],
+ "bus_peak_dbfs": {
+  "sfx": -10.7,
+  "amb": -29.6,
+  "music": -15.5
+ }
+}

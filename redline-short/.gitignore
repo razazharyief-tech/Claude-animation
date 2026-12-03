@@ -8,3 +8,5 @@ render-progress.json
 render-progress-*.json
 render.log
 audio/tts.log
+audio/real/src/
+audio_real.m4a
