@@ -34,6 +34,7 @@ function smearable(mat) {
 }
 const rep = (t, x, y) => { t = t.clone(); t.repeat.set(x, y); t.anisotropy = window.QUALITY?.aniso ?? 4; t.needsUpdate = true; return t; };
 
+export const CHUNKS = [];
 function instanced(scene, root, pts, castShadow = false, chunk = 8) {
   // split into x-chunks with real bounding spheres so off-screen clumps are culled (vertex cost dominates on CPU GL)
   root.updateMatrixWorld(true);
@@ -45,7 +46,7 @@ function instanced(scene, root, pts, castShadow = false, chunk = 8) {
     for (const ps of groups.values()) {
       const im = new THREE.InstancedMesh(g, m, ps.length), mtx = new THREE.Matrix4(), q = new THREE.Quaternion();
       ps.forEach((p, i) => { q.setFromEuler(new THREE.Euler(0, p.ry, 0)); mtx.compose(V(p.x, 0, p.z), q, V(p.s, p.s * (p.sy || 1), p.s)); im.setMatrixAt(i, mtx); });
-      im.computeBoundingSphere(); im.castShadow = castShadow; im.receiveShadow = true; im.frustumCulled = true; scene.add(im);
+      im.computeBoundingSphere(); im.castShadow = castShadow; im.receiveShadow = true; im.frustumCulled = true; scene.add(im); CHUNKS.push(im);
     }
   });
 }

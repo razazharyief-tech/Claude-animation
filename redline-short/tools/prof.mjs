@@ -4,7 +4,7 @@ const ROOT = process.cwd(); const types = { '.html': 'text/html', '.js': 'text/j
 const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); fs.readFile(p, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': types[path.extname(p)] || 'application/octet-stream' }); r.end(d); }); }).listen(0);
 const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const pg = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 pg.on('pageerror', e => console.log('ERR', e.message));
-await pg.goto(`http://localhost:${srv.address().port}/index.html?render=1&scale=0.5&msaa=0&grass=1`); await pg.waitForFunction(() => window.renderAt && window.ready); await pg.evaluate(() => window.ready);
+await pg.goto(`http://localhost:${srv.address().port}/index.html?render=1&scale=0.5&msaa=0&grass=1${process.env.QS ? "&" + process.env.QS : ""}`); await pg.waitForFunction(() => window.renderAt && window.ready); await pg.evaluate(() => window.ready);
 const T = +(process.argv[2] || 5.6);
 const res = await pg.evaluate((T) => {
   const { getShot, renderer, composer } = window.__dbg; const gl = renderer.getContext(); const px = new Uint8Array(4);

@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { makeCard, drawRider, drawCyclist, human, AMIR, AMIR_BARE, DEALER, KID } from './chars2d.js';
-import { A, roadWorld, garageWorld, followSun, smokeTrail, SUN_ROAD, SUN_GARAGE } from './world.js';
+import { A, roadWorld, garageWorld, followSun, smokeTrail, SUN_ROAD, SUN_GARAGE, CHUNKS } from './world.js';
 import { makeEngine, makeMacro, makeCluster, comicText, makeOilPan } from './engine.js';
 import { kf, lerp, smooth, easeOut, easeIn, easeInOut, range, clamp, V, cam, place, shake } from './anim.js';
 import { CAPTIONS as CAPS, DURATION as DUR } from './captions.js';
@@ -89,7 +89,7 @@ const DOF = (focus, ap = 0.008, mb = 0.016) => ({ focus, aperture: ap, maxblur: 
 function roadShot(fn) {
   return ({ makeStage }) => {
     const R = ROAD({ makeStage }); const c = cam(30);
-    return { scene: R.scene, camera: c, update(lt, t) { R.w.setSmear(0); return fn(R, c, lt, t); } };
+    return { scene: R.scene, camera: c, update(lt, t) { R.w.setSmear(0); CHUNKS.forEach(m => (m.visible = true)); return fn(R, c, lt, t); } };
   };
 }
 function garageShot(fn) {
@@ -121,6 +121,7 @@ function clusterShot(rpmFn, { odo = '000012', shakeAmp = 1, push = 0.04, red } =
   return roadShot((R, c, lt, t) => {
     show(R, [R.cluster.group]);
     const P = V(0.5, 1.0, LANE); R.cluster.group.position.copy(P);
+    CHUNKS.forEach(m => (m.visible = m.boundingSphere.center.x < P.x + 18));   // road ahead: far grass is pure blur, skip it
     const rpm = rpmFn(lt, t); R.cluster.set({ rpm, odo, shift: rpm > 9.6 ? (Math.sin(t * 40) > 0 ? 1 : 0.25) : 0 });
     const s = shake(t * 3, shakeAmp * (rpm > 9 ? 2.2 : 0.6));
     place(c, [P.x - 0.5 + push * range(lt, 0, 2) + s[0] * 0.5, P.y + 0.13 + s[1] * 0.5, P.z + 0.05 + s[2] * 0.5], [P.x, P.y + 0.005, P.z]);
