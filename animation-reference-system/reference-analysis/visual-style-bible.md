@@ -81,3 +81,22 @@ Depth of field on most shots (soft background in close-ups), light bloom, slight
 3. Depth of field plus camera movement creating parallax.
 4. Particles on every impact.
 5. Contrast between a simple character and a rich world.
+
+## F. High-quality rendering details (pixel study at native 1080×1920)
+Measured on full-resolution frames: v2 9.6 s (Eddie medium close-up), v4 0.5 s (Jerry), v2 38.0 s (saloon), v4 36.6 s (hospital), v6 2.0 s (road).
+
+| Element | What the pixels show | How we reproduce it |
+|---|---|---|
+| Ink colour | Warm dark brown-violet (≈ #2b2026), never pure black | `INK = '#2b2026'` for 2D cards and 3D hulls |
+| Line weight | Head/body outline ≈ 14–18 px at 1080 width in medium close-ups; inner detail lines (lapels, stitches) ≈ 5–8 px | 2 weights: 14–15 px outer, 4–6 px detail; limbs 25–27 px |
+| Head shading | Hard-edged cel band: the hat shadow is a cool lavender band on the upper head; a soft terminator crescent on the side away from the light; a thin rim highlight on the lit edge | `lightX` per shot drives the crescent and rim; hat-shadow ellipse clipped to the head |
+| Clothing | Two-tone: base colour, darker shadow side with a hard edge, a light rim stripe along the lit edge, light dashed stitches, buttons with outlines | Clip to the torso, then shadow rect, rim stroke, dashed stitches, pocket |
+| Hair and facial hair | Built from strands: darker strand lines plus light highlight streaks (Jerry's hair, Eddie's moustache) | Lobed shapes plus light strand arcs |
+| Faces up close | Eyes are solid dark ovals with no highlight; half-lids are flat cuts; brows are thick rounded capsules | Lids drawn by clipping the eye, not by painting over it |
+| 3D props in toon sets | Cel-shaded with ink outlines (saloon table, chips, cards; hospital bed rails) | `toon.js`: MeshToonMaterial with a 3-step gradient + constant-screen-width inverted hull (≈ 3 px) |
+| Realistic sets (v6) | PBR materials, no outlines, dense foliage | Leave outlines off for those sets |
+| Animation cadence | Every frame changes (on 1s at 30 fps), no holds on twos; camera moves ease out smoothly (frame diffs 30 → 2 over 0.5 s) | Render every frame; eased camera; temporal smoothing at segment joins |
+| Expression timing | Blinks last ~2 frames; expression swaps are instant on the stressed word | Expression switches keyed to word times |
+| Render size | Native 1080×1920 (lines are crisp) | Render natively at 1080×1920; character canvases at 2× |
+| Sky | Flat cartoon cumulus with soft blue undersides; warm sun glow | `clouds()` and `sunGlow()` sprites |
+| Depth | Atmospheric haze on distant layers plus depth of field | Scene fog matched to the horizon colour + bokeh pass |
