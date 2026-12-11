@@ -1,0 +1,589 @@
+{
+ "placements": [
+  {
+   "t": 4.9,
+   "sample": "gust",
+   "gain_db": 0
+  },
+  {
+   "t": 5.3,
+   "sample": "swosh",
+   "gain_db": -2
+  },
+  {
+   "t": 5.35,
+   "sample": "swosh_lo",
+   "gain_db": -4
+  },
+  {
+   "t": 7.3,
+   "sample": "flap",
+   "gain_db": -6
+  },
+  {
+   "t": 8.85,
+   "sample": "swosh",
+   "gain_db": -6
+  },
+  {
+   "t": 12.48,
+   "sample": "ding",
+   "gain_db": -2
+  },
+  {
+   "t": 12.5,
+   "sample": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 15.1,
+   "sample": "swosh",
+   "gain_db": -3
+  },
+  {
+   "t": 15.32,
+   "sample": "thud_s",
+   "gain_db": -10
+  },
+  {
+   "t": 16.15,
+   "sample": "kaching",
+   "gain_db": -2
+  },
+  {
+   "t": 17.1,
+   "sample": "swosh_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 18.7,
+   "sample": "bag_grab",
+   "gain_db": -2
+  },
+  {
+   "t": 19.35,
+   "sample": "swosh",
+   "gain_db": -5
+  },
+  {
+   "t": 19.85,
+   "sample": "run",
+   "gain_db": -3
+  },
+  {
+   "t": 19.85,
+   "sample": "bag_long",
+   "gain_db": -6
+  },
+  {
+   "t": 21.75,
+   "sample": "swosh",
+   "gain_db": -4
+  },
+  {
+   "t": 21.77,
+   "sample": "flap_short",
+   "gain_db": -12
+  },
+  {
+   "t": 22.05,
+   "sample": "swosh",
+   "gain_db": -5
+  },
+  {
+   "t": 22.07,
+   "sample": "flap_short",
+   "gain_db": -12
+  },
+  {
+   "t": 22.35,
+   "sample": "swosh",
+   "gain_db": -6
+  },
+  {
+   "t": 22.37,
+   "sample": "flap_short",
+   "gain_db": -12
+  },
+  {
+   "t": 22.65,
+   "sample": "swosh",
+   "gain_db": -7
+  },
+  {
+   "t": 22.67,
+   "sample": "flap_short",
+   "gain_db": -12
+  },
+  {
+   "t": 23.15,
+   "sample": "boing",
+   "gain_db": -3
+  },
+  {
+   "t": 23.0,
+   "sample": "bag_grab",
+   "gain_db": -10
+  },
+  {
+   "t": 24.32,
+   "sample": "swosh_lo",
+   "gain_db": -3
+  },
+  {
+   "t": 26.0,
+   "sample": "hammer",
+   "gain_db": -2
+  },
+  {
+   "t": 26.33,
+   "sample": "hammer2",
+   "gain_db": -3
+  },
+  {
+   "t": 26.66,
+   "sample": "hammer",
+   "gain_db": -4
+  },
+  {
+   "t": 27.0,
+   "sample": "hammer2",
+   "gain_db": -2
+  },
+  {
+   "t": 27.4,
+   "sample": "hammer",
+   "gain_db": -3
+  },
+  {
+   "t": 27.73,
+   "sample": "hammer2",
+   "gain_db": -4
+  },
+  {
+   "t": 28.06,
+   "sample": "hammer",
+   "gain_db": -2
+  },
+  {
+   "t": 28.4,
+   "sample": "hammer2",
+   "gain_db": -3
+  },
+  {
+   "t": 29.95,
+   "sample": "thud",
+   "gain_db": -3
+  },
+  {
+   "t": 30.86,
+   "sample": "clank",
+   "gain_db": -3
+  },
+  {
+   "t": 31.95,
+   "sample": "thud",
+   "gain_db": -3
+  },
+  {
+   "t": 32.2,
+   "sample": "clank_lo",
+   "gain_db": -3
+  },
+  {
+   "t": 32.45,
+   "sample": "barrel",
+   "gain_db": -3
+  },
+  {
+   "t": 32.75,
+   "sample": "boing",
+   "gain_db": -3
+  },
+  {
+   "t": 33.05,
+   "sample": "clank",
+   "gain_db": -3
+  },
+  {
+   "t": 33.35,
+   "sample": "thud_s",
+   "gain_db": -3
+  },
+  {
+   "t": 33.7,
+   "sample": "hiss",
+   "gain_db": -3
+  },
+  {
+   "t": 34.0,
+   "sample": "knock",
+   "gain_db": -3
+  },
+  {
+   "t": 29.75,
+   "sample": "swosh_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 30.7,
+   "sample": "swosh_lo",
+   "gain_db": -7
+  },
+  {
+   "t": 33.45,
+   "sample": "boing_big",
+   "gain_db": -6
+  },
+  {
+   "t": 35.0,
+   "sample": "hammer",
+   "gain_db": -6
+  },
+  {
+   "t": 35.33,
+   "sample": "clank",
+   "gain_db": -6
+  },
+  {
+   "t": 35.66,
+   "sample": "hammer2",
+   "gain_db": -6
+  },
+  {
+   "t": 35.99,
+   "sample": "knock",
+   "gain_db": -6
+  },
+  {
+   "t": 36.32,
+   "sample": "clank_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 36.65,
+   "sample": "hammer",
+   "gain_db": -6
+  },
+  {
+   "t": 36.4,
+   "sample": "swosh",
+   "gain_db": -6
+  },
+  {
+   "t": 36.7,
+   "sample": "swosh_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 36.95,
+   "sample": "engine_start",
+   "gain_db": -7
+  },
+  {
+   "t": 37.3,
+   "sample": "inflate",
+   "gain_db": -3
+  },
+  {
+   "t": 38.16,
+   "sample": "ding_hi",
+   "gain_db": -6
+  },
+  {
+   "t": 38.2,
+   "sample": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 39.0,
+   "sample": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 39.22,
+   "sample": "pop_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 39.44,
+   "sample": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 39.66,
+   "sample": "pop_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 39.88,
+   "sample": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 40.1,
+   "sample": "pop_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 42.2,
+   "sample": "swosh",
+   "gain_db": -4
+  },
+  {
+   "t": 42.32,
+   "sample": "thud",
+   "gain_db": -6
+  },
+  {
+   "t": 42.5,
+   "sample": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 42.7,
+   "sample": "pop_lo",
+   "gain_db": -8
+  },
+  {
+   "t": 43.55,
+   "sample": "knock",
+   "gain_db": -3
+  },
+  {
+   "t": 43.6,
+   "sample": "thud_s",
+   "gain_db": -8
+  },
+  {
+   "t": 44.55,
+   "sample": "ding_small",
+   "gain_db": -6
+  },
+  {
+   "t": 45.6,
+   "sample": "ding_small",
+   "gain_db": -5
+  },
+  {
+   "t": 45.62,
+   "sample": "ding",
+   "gain_db": -12
+  },
+  {
+   "t": 47.0,
+   "sample": "steps",
+   "gain_db": -8
+  },
+  {
+   "t": 49.0,
+   "sample": "kaching",
+   "gain_db": -3
+  },
+  {
+   "t": 49.45,
+   "sample": "bag_grab",
+   "gain_db": -8
+  },
+  {
+   "t": 51.1,
+   "sample": "bag_untie",
+   "gain_db": -5
+  },
+  {
+   "t": 52.44,
+   "sample": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 53.2,
+   "sample": "release",
+   "gain_db": -1
+  },
+  {
+   "t": 53.25,
+   "sample": "blast",
+   "gain_db": -4
+  },
+  {
+   "t": 53.4,
+   "sample": "scream",
+   "gain_db": -9
+  },
+  {
+   "t": 54.5,
+   "sample": "blast",
+   "gain_db": -2
+  },
+  {
+   "t": 54.5,
+   "sample": "swosh_lo",
+   "gain_db": -3
+  },
+  {
+   "t": 55.62,
+   "sample": "swosh",
+   "gain_db": -4
+  },
+  {
+   "t": 55.9,
+   "sample": "fall",
+   "gain_db": -2
+  },
+  {
+   "t": 55.92,
+   "sample": "thud",
+   "gain_db": -6
+  },
+  {
+   "t": 57.6,
+   "sample": "swosh",
+   "gain_db": -8
+  },
+  {
+   "t": 58.05,
+   "sample": "coin",
+   "gain_db": -6
+  },
+  {
+   "t": 58.8,
+   "sample": "trombone",
+   "gain_db": -7
+  },
+  {
+   "t": 61.7,
+   "sample": "swosh_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 62.88,
+   "sample": "swosh",
+   "gain_db": -3
+  },
+  {
+   "t": 64.95,
+   "sample": "ding",
+   "gain_db": -3
+  },
+  {
+   "t": 65.8,
+   "sample": "ding_hi",
+   "gain_db": -3
+  },
+  {
+   "t": 65.85,
+   "sample": "ding_small",
+   "gain_db": -6
+  },
+  {
+   "t": 66.3,
+   "sample": "steps",
+   "gain_db": -9
+  },
+  {
+   "t": 67.6,
+   "sample": "steps",
+   "gain_db": -10
+  },
+  {
+   "t": 68.0,
+   "sample": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 68.62,
+   "sample": "knock",
+   "gain_db": -8
+  },
+  {
+   "t": 68.65,
+   "sample": "thud_s",
+   "gain_db": -6
+  },
+  {
+   "t": 68.7,
+   "sample": "fan_spinup",
+   "gain_db": -6
+  },
+  {
+   "t": 69.0,
+   "sample": "swosh",
+   "gain_db": -8
+  },
+  {
+   "t": 69.85,
+   "sample": "kaching",
+   "gain_db": -6
+  },
+  {
+   "t": 69.8,
+   "sample": "coin_s",
+   "gain_db": -6
+  },
+  {
+   "t": 71.02,
+   "sample": "cheer",
+   "gain_db": -6
+  },
+  {
+   "t": 71.05,
+   "sample": "pop",
+   "gain_db": -3
+  },
+  {
+   "t": 71.1,
+   "sample": "pop_lo",
+   "gain_db": -4
+  },
+  {
+   "t": 71.08,
+   "sample": "ding_hi",
+   "gain_db": -8
+  }
+ ],
+ "files_used": [
+  "audio/real/src/backyard.mp3",
+  "audio/real/src/bag_rustle.mp3",
+  "audio/real/src/balloon_scream.mp3",
+  "audio/real/src/bell_ding.mp3",
+  "audio/real/src/bodyfall.mp3",
+  "audio/real/src/boing.mp3",
+  "audio/real/src/breeze.mp3",
+  "audio/real/src/chching.mp3",
+  "audio/real/src/clank_ring.mp3",
+  "audio/real/src/coin1.mp3",
+  "audio/real/src/coin_drop.mp3",
+  "audio/real/src/crowd_cheer.mp3",
+  "audio/real/src/desk_fan.mp3",
+  "audio/real/src/ding1.mp3",
+  "audio/real/src/expels_air.mp3",
+  "audio/real/src/fan_motor.mp3",
+  "audio/real/src/flag.mp3",
+  "audio/real/src/flag_flap.mp3",
+  "audio/real/src/gavel.mp3",
+  "audio/real/src/hammer_wood.mp3",
+  "audio/real/src/harp_boing.mp3",
+  "audio/real/src/heavy_thud.mp3",
+  "audio/real/src/hiss.mp3",
+  "audio/real/src/inflate.mp3",
+  "audio/real/src/machinery.mp3",
+  "audio/real/src/metal_barrel.mp3",
+  "audio/real/src/numskull.mp3",
+  "audio/real/src/old_car_start.mp3",
+  "audio/real/src/pop2.mp3",
+  "audio/real/src/pop5.mp3",
+  "audio/real/src/run_grass.mp3",
+  "audio/real/src/sad_trombone.mp3",
+  "audio/real/src/steps_grass.mp3",
+  "audio/real/src/swosh.flac",
+  "audio/real/src/thud.mp3",
+  "audio/real/src/wind3.mp3",
+  "audio/real/src/wind_gust.mp3",
+  "audio/real/src/wind_scape.mp3"
+ ],
+ "bus_peak_dbfs": {
+  "sfx": -7.0,
+  "amb": -16.2,
+  "music": -18.6
+ }
+}

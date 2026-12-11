@@ -1,0 +1,1325 @@
+{
+ "duration": 76.5,
+ "samples": {
+  "swosh": {
+   "file": "audio/real/src/swosh.flac",
+   "start": 0,
+   "fade_out": 0.05,
+   "norm_peak_db": -3
+  },
+  "swosh_lo": {
+   "file": "audio/real/src/swosh.flac",
+   "start": 0,
+   "pitch": -5,
+   "fade_out": 0.05,
+   "norm_peak_db": -3
+  },
+  "gust": {
+   "file": "audio/real/src/wind_gust.mp3",
+   "start": 0.25,
+   "fade_in": 0.25,
+   "fade_out": 1.5,
+   "end": 7.7,
+   "norm_peak_db": -3
+  },
+  "blast": {
+   "file": "audio/real/src/wind_scape.mp3",
+   "start": 0,
+   "fade_in": 0.08,
+   "fade_out": 1.2,
+   "eq": {
+    "hp": 120
+   },
+   "end": 4.0,
+   "norm_peak_db": -3
+  },
+  "flap": {
+   "file": "audio/real/src/flag.mp3",
+   "start": 8.0,
+   "fade_in": 0.2,
+   "fade_out": 0.4,
+   "end": 13.0,
+   "norm_peak_db": -3
+  },
+  "flap_short": {
+   "file": "audio/real/src/flag_flap.mp3",
+   "start": 2.6,
+   "fade_out": 0.2,
+   "end": 3.8,
+   "norm_peak_db": -3
+  },
+  "ding": {
+   "file": "audio/real/src/bell_ding.mp3",
+   "start": 0.0,
+   "fade_out": 0.8,
+   "end": 2.4,
+   "norm_peak_db": -3
+  },
+  "ding_hi": {
+   "file": "audio/real/src/bell_ding.mp3",
+   "start": 0.0,
+   "pitch": 5,
+   "fade_out": 0.8,
+   "end": 2.4,
+   "norm_peak_db": -3
+  },
+  "ding_small": {
+   "file": "audio/real/src/ding1.mp3",
+   "start": 0,
+   "pitch": 7,
+   "fade_out": 0.2,
+   "end": 0.52,
+   "norm_peak_db": -3
+  },
+  "kaching": {
+   "file": "audio/real/src/chching.mp3",
+   "start": 0.05,
+   "fade_out": 0.3,
+   "end": 1.45,
+   "norm_peak_db": -3
+  },
+  "bag_grab": {
+   "file": "audio/real/src/bag_rustle.mp3",
+   "start": 8.0,
+   "fade_in": 0.03,
+   "fade_out": 0.2,
+   "norm_peak_db": -6,
+   "end": 9.0
+  },
+  "bag_long": {
+   "file": "audio/real/src/bag_rustle.mp3",
+   "start": 19.0,
+   "fade_in": 0.1,
+   "fade_out": 0.3,
+   "norm_peak_db": -6,
+   "end": 21.0
+  },
+  "bag_untie": {
+   "file": "audio/real/src/bag_rustle.mp3",
+   "start": 22.0,
+   "fade_in": 0.05,
+   "fade_out": 0.2,
+   "norm_peak_db": -6,
+   "end": 23.4
+  },
+  "run": {
+   "file": "audio/real/src/run_grass.mp3",
+   "start": 0.0,
+   "fade_out": 0.1,
+   "end": 2.19,
+   "norm_peak_db": -3
+  },
+  "steps": {
+   "file": "audio/real/src/steps_grass.mp3",
+   "start": 0.0,
+   "fade_out": 0.1,
+   "end": 2.21,
+   "norm_peak_db": -3
+  },
+  "boing": {
+   "file": "audio/real/src/harp_boing.mp3",
+   "start": 0,
+   "fade_out": 0.1,
+   "end": 0.77,
+   "norm_peak_db": -3
+  },
+  "boing_big": {
+   "file": "audio/real/src/boing.mp3",
+   "start": 0.1,
+   "fade_out": 0.4,
+   "end": 2.25,
+   "norm_peak_db": -3
+  },
+  "hammer": {
+   "file": "audio/real/src/hammer_wood.mp3",
+   "start": 2.46,
+   "fade_out": 0.08,
+   "end": 2.92,
+   "norm_peak_db": -3
+  },
+  "hammer2": {
+   "file": "audio/real/src/hammer_wood.mp3",
+   "start": 3.0,
+   "fade_out": 0.08,
+   "pitch": 1.5,
+   "end": 3.45,
+   "norm_peak_db": -3
+  },
+  "knock": {
+   "file": "audio/real/src/gavel.mp3",
+   "start": 0.2,
+   "fade_out": 0.15,
+   "end": 1.0,
+   "norm_peak_db": -3
+  },
+  "clank": {
+   "file": "audio/real/src/clank_ring.mp3",
+   "start": 0.3,
+   "fade_out": 0.6,
+   "end": 2.0,
+   "norm_peak_db": -3
+  },
+  "clank_lo": {
+   "file": "audio/real/src/clank_ring.mp3",
+   "start": 0.3,
+   "pitch": -5,
+   "fade_out": 0.6,
+   "end": 2.0,
+   "norm_peak_db": -3
+  },
+  "barrel": {
+   "file": "audio/real/src/metal_barrel.mp3",
+   "start": 0,
+   "fade_out": 0.4,
+   "end": 1.89,
+   "norm_peak_db": -3
+  },
+  "thud": {
+   "file": "audio/real/src/heavy_thud.mp3",
+   "start": 0.6,
+   "fade_out": 0.4,
+   "end": 2.2,
+   "norm_peak_db": -3
+  },
+  "thud_s": {
+   "file": "audio/real/src/thud.mp3",
+   "start": 0,
+   "end": 0.17,
+   "norm_peak_db": -3
+  },
+  "fall": {
+   "file": "audio/real/src/bodyfall.mp3",
+   "start": 0,
+   "end": 0.35,
+   "norm_peak_db": -3
+  },
+  "pop": {
+   "file": "audio/real/src/pop2.mp3",
+   "start": 0,
+   "end": 0.14,
+   "norm_peak_db": -3
+  },
+  "pop_lo": {
+   "file": "audio/real/src/pop5.mp3",
+   "start": 0,
+   "pitch": -4,
+   "end": 0.13,
+   "norm_peak_db": -3
+  },
+  "coin": {
+   "file": "audio/real/src/coin_drop.mp3",
+   "start": 0,
+   "fade_out": 0.3,
+   "end": 1.53,
+   "norm_peak_db": -3
+  },
+  "coin_s": {
+   "file": "audio/real/src/coin1.mp3",
+   "start": 0,
+   "end": 0.32,
+   "norm_peak_db": -3
+  },
+  "engine_start": {
+   "file": "audio/real/src/old_car_start.mp3",
+   "start": 0.4,
+   "pitch": 3,
+   "fade_out": 0.6,
+   "eq": {
+    "hp": 90
+   },
+   "end": 7.5,
+   "norm_peak_db": -3
+  },
+  "inflate": {
+   "file": "audio/real/src/inflate.mp3",
+   "start": 0.4,
+   "pitch": 4,
+   "fade_out": 0.15,
+   "end": 3.6,
+   "norm_peak_db": -3
+  },
+  "release": {
+   "file": "audio/real/src/expels_air.mp3",
+   "start": 0.0,
+   "fade_in": 0.02,
+   "fade_out": 0.8,
+   "end": 3.2,
+   "norm_peak_db": -3
+  },
+  "scream": {
+   "file": "audio/real/src/balloon_scream.mp3",
+   "start": 0.0,
+   "fade_out": 0.4,
+   "end": 2.2,
+   "norm_peak_db": -3
+  },
+  "hiss": {
+   "file": "audio/real/src/hiss.mp3",
+   "start": 0.1,
+   "fade_out": 0.3,
+   "end": 1.47,
+   "norm_peak_db": -3
+  },
+  "trombone": {
+   "file": "audio/real/src/sad_trombone.mp3",
+   "start": 0.0,
+   "fade_out": 0.6,
+   "end": 5.2,
+   "norm_peak_db": -3
+  },
+  "cheer": {
+   "file": "audio/real/src/crowd_cheer.mp3",
+   "start": 0.0,
+   "fade_in": 0.05,
+   "fade_out": 1.5,
+   "end": 7.4,
+   "norm_peak_db": -3
+  },
+  "fan_spinup": {
+   "file": "audio/real/src/desk_fan.mp3",
+   "start": 0.0,
+   "fade_in": 1.2,
+   "fade_out": 0.3,
+   "end": 3.0,
+   "norm_peak_db": -3
+  }
+ },
+ "place": [
+  {
+   "sample": "gust",
+   "at": 4.9,
+   "gain_db": 0,
+   "pan": -0.3,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 5.3,
+   "gain_db": -2,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 5.35,
+   "gain_db": -4,
+   "pan": -0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "flap",
+   "at": 7.3,
+   "gain_db": -6,
+   "pan": 0.2,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 8.85,
+   "gain_db": -6,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding",
+   "at": 12.48,
+   "gain_db": -2,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 12.5,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 15.1,
+   "gain_db": -3,
+   "pan": 0.2,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud_s",
+   "at": 15.32,
+   "gain_db": -10,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "kaching",
+   "at": 16.15,
+   "gain_db": -2,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 17.1,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "bag_grab",
+   "at": 18.7,
+   "gain_db": -2,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 19.35,
+   "gain_db": -5,
+   "pan": -0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "run",
+   "at": 19.85,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "bag_long",
+   "at": 19.85,
+   "gain_db": -6,
+   "pan": 0.2,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 21.75,
+   "gain_db": -4,
+   "pan": 0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "flap_short",
+   "at": 21.77,
+   "gain_db": -12,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 22.05,
+   "gain_db": -5,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "flap_short",
+   "at": 22.07,
+   "gain_db": -12,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 22.35,
+   "gain_db": -6,
+   "pan": 0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "flap_short",
+   "at": 22.37,
+   "gain_db": -12,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 22.65,
+   "gain_db": -7,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "flap_short",
+   "at": 22.67,
+   "gain_db": -12,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "boing",
+   "at": 23.15,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "bag_grab",
+   "at": 23.0,
+   "gain_db": -10,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 24.32,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 26.0,
+   "gain_db": -2,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer2",
+   "at": 26.33,
+   "gain_db": -3,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 26.66,
+   "gain_db": -4,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer2",
+   "at": 27.0,
+   "gain_db": -2,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 27.4,
+   "gain_db": -3,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer2",
+   "at": 27.73,
+   "gain_db": -4,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 28.06,
+   "gain_db": -2,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer2",
+   "at": 28.4,
+   "gain_db": -3,
+   "pan": 0.15,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud",
+   "at": 29.95,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "clank",
+   "at": 30.86,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud",
+   "at": 31.95,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "clank_lo",
+   "at": 32.2,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "barrel",
+   "at": 32.45,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "boing",
+   "at": 32.75,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "clank",
+   "at": 33.05,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud_s",
+   "at": 33.35,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hiss",
+   "at": 33.7,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "knock",
+   "at": 34.0,
+   "gain_db": -3,
+   "pan": 0.1,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 29.75,
+   "gain_db": -6,
+   "pan": 0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 30.7,
+   "gain_db": -7,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "boing_big",
+   "at": 33.45,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 35.0,
+   "gain_db": -6,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "clank",
+   "at": 35.33,
+   "gain_db": -6,
+   "pan": -0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer2",
+   "at": 35.66,
+   "gain_db": -6,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "knock",
+   "at": 35.99,
+   "gain_db": -6,
+   "pan": -0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "clank_lo",
+   "at": 36.32,
+   "gain_db": -6,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "hammer",
+   "at": 36.65,
+   "gain_db": -6,
+   "pan": -0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 36.4,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 36.7,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "engine_start",
+   "at": 36.95,
+   "gain_db": -7,
+   "pan": -0.2,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "inflate",
+   "at": 37.3,
+   "gain_db": -3,
+   "pan": 0.3,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_hi",
+   "at": 38.16,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 38.2,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 39.0,
+   "gain_db": -6,
+   "pan": -0.5,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop_lo",
+   "at": 39.22,
+   "gain_db": -6,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 39.44,
+   "gain_db": -6,
+   "pan": -0.09999999999999998,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop_lo",
+   "at": 39.66,
+   "gain_db": -6,
+   "pan": 0.10000000000000009,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 39.88,
+   "gain_db": -6,
+   "pan": 0.30000000000000004,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop_lo",
+   "at": 40.1,
+   "gain_db": -6,
+   "pan": 0.5,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 42.2,
+   "gain_db": -4,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud",
+   "at": 42.32,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 42.5,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop_lo",
+   "at": 42.7,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "knock",
+   "at": 43.55,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud_s",
+   "at": 43.6,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_small",
+   "at": 44.55,
+   "gain_db": -6,
+   "pan": -0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_small",
+   "at": 45.6,
+   "gain_db": -5,
+   "pan": 0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding",
+   "at": 45.62,
+   "gain_db": -12,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "steps",
+   "at": 47.0,
+   "gain_db": -8,
+   "pan": 0.4,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "kaching",
+   "at": 49.0,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "bag_grab",
+   "at": 49.45,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "bag_untie",
+   "at": 51.1,
+   "gain_db": -5,
+   "pan": 0.3,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 52.44,
+   "gain_db": -4,
+   "pan": 0.3,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "release",
+   "at": 53.2,
+   "gain_db": -1,
+   "pan": 0.2,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "blast",
+   "at": 53.25,
+   "gain_db": -4,
+   "pan": 0,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "scream",
+   "at": 53.4,
+   "gain_db": -9,
+   "pan": 0.3,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "blast",
+   "at": 54.5,
+   "gain_db": -2,
+   "pan": -0.2,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 54.5,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 55.62,
+   "gain_db": -4,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "fall",
+   "at": 55.9,
+   "gain_db": -2,
+   "pan": -0.2,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud",
+   "at": 55.92,
+   "gain_db": -6,
+   "pan": -0.2,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 57.6,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "coin",
+   "at": 58.05,
+   "gain_db": -6,
+   "pan": 0.2,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "trombone",
+   "at": 58.8,
+   "gain_db": -7,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh_lo",
+   "at": 61.7,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 62.88,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding",
+   "at": 64.95,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_hi",
+   "at": 65.8,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_small",
+   "at": 65.85,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "steps",
+   "at": 66.3,
+   "gain_db": -9,
+   "pan": -0.3,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "steps",
+   "at": 67.6,
+   "gain_db": -10,
+   "pan": 0.4,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 68.0,
+   "gain_db": -5,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "knock",
+   "at": 68.62,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "thud_s",
+   "at": 68.65,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "fan_spinup",
+   "at": 68.7,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "swosh",
+   "at": 69.0,
+   "gain_db": -8,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "kaching",
+   "at": 69.85,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "coin_s",
+   "at": 69.8,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "cheer",
+   "at": 71.02,
+   "gain_db": -6,
+   "pan": 0,
+   "align": "start",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop",
+   "at": 71.05,
+   "gain_db": -3,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "pop_lo",
+   "at": 71.1,
+   "gain_db": -4,
+   "pan": 0.4,
+   "align": "attack",
+   "bus": "sfx"
+  },
+  {
+   "sample": "ding_hi",
+   "at": 71.08,
+   "gain_db": -8,
+   "pan": 0,
+   "align": "attack",
+   "bus": "sfx"
+  }
+ ],
+ "ambience": [
+  {
+   "file": "audio/real/src/backyard.mp3",
+   "src_start": 2,
+   "src_end": 60,
+   "at": 0,
+   "until": 19.9,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "gain_db": 6
+  },
+  {
+   "file": "audio/real/src/backyard.mp3",
+   "src_start": 3,
+   "src_end": 60,
+   "at": 19.85,
+   "until": 25.75,
+   "fade_in": 0.1,
+   "fade_out": 0.2,
+   "gain_db": 6
+  },
+  {
+   "file": "audio/real/src/backyard.mp3",
+   "src_start": 2,
+   "src_end": 60,
+   "at": 25.68,
+   "until": 41.5,
+   "fade_in": 0.1,
+   "fade_out": 0.2,
+   "gain_db": 6
+  },
+  {
+   "file": "audio/real/src/backyard.mp3",
+   "src_start": 10,
+   "src_end": 70,
+   "at": 41.45,
+   "until": 76.5,
+   "fade_in": 0.1,
+   "fade_out": 1.5,
+   "gain_db": 7
+  },
+  {
+   "file": "audio/real/src/breeze.mp3",
+   "src_start": 2,
+   "src_end": 30,
+   "at": 0,
+   "until": 4.95,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "gain_db": -10
+  },
+  {
+   "file": "audio/real/src/wind3.mp3",
+   "src_start": 3,
+   "src_end": 23,
+   "at": 5.0,
+   "until": 11.6,
+   "fade_in": 0.4,
+   "fade_out": 1.4,
+   "gain_db": 2
+  },
+  {
+   "file": "audio/real/src/wind3.mp3",
+   "src_start": 5,
+   "src_end": 23,
+   "at": 19.85,
+   "until": 23.9,
+   "fade_in": 0.1,
+   "fade_out": 0.8,
+   "gain_db": -2
+  },
+  {
+   "file": "audio/real/src/old_car_start.mp3",
+   "src_start": 9,
+   "src_end": 27,
+   "at": 38.3,
+   "until": 41.5,
+   "fade_in": 0.6,
+   "fade_out": 0.3,
+   "gain_db": -8,
+   "pitch": 3,
+   "bus": "sfx",
+   "eq": {
+    "hp": 90
+   }
+  },
+  {
+   "file": "audio/real/src/machinery.mp3",
+   "src_start": 0,
+   "src_end": 5.5,
+   "at": 37.1,
+   "until": 41.5,
+   "fade_in": 0.3,
+   "fade_out": 0.3,
+   "gain_db": -10,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/fan_motor.mp3",
+   "src_start": 0.5,
+   "src_end": 8.5,
+   "at": 37.0,
+   "until": 41.5,
+   "fade_in": 0.5,
+   "fade_out": 0.3,
+   "gain_db": -10,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/desk_fan.mp3",
+   "src_start": 2,
+   "src_end": 14.5,
+   "at": 69.3,
+   "until": 76.5,
+   "fade_in": 0.4,
+   "fade_out": 1.5,
+   "gain_db": -12,
+   "bus": "sfx"
+  },
+  {
+   "file": "audio/real/src/breeze.mp3",
+   "src_start": 5,
+   "src_end": 30,
+   "at": 69.0,
+   "until": 76.5,
+   "fade_in": 0.6,
+   "fade_out": 1.5,
+   "gain_db": -6
+  }
+ ],
+ "music": {
+  "file": "audio/real/src/numskull.mp3",
+  "gain_db": 0,
+  "segments": [
+   {
+    "src_from": 0.0,
+    "src_to": 51.2,
+    "at": 0.0,
+    "until": 58.65,
+    "fade_in": 0.02,
+    "fade_out": 0.35
+   },
+   {
+    "src_from": 25.6,
+    "src_to": 51.2,
+    "at": 61.55,
+    "until": 76.5,
+    "fade_in": 0.25,
+    "fade_out": 1.8
+   }
+  ]
+ },
+ "buses": {
+  "sfx": {
+   "gain_db": -9
+  },
+  "amb": {
+   "gain_db": -14
+  },
+  "music": {
+   "gain_db": -15
+  }
+ },
+ "voice": {
+  "file": "audio/vo.wav",
+  "gain_db": -1,
+  "duck": {
+   "music": -8,
+   "sfx": -5,
+   "amb": -3
+  }
+ }
+}

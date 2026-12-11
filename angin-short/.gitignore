@@ -1,0 +1,15 @@
+node_modules
+*.mp4
+stills/
+audio/*.wav
+assets
+render-progress.json
+.parts/
+render-progress-*.json
+render.log
+audio/tts.log
+audio/real/src/
+audio_real.m4a
+audio/*.mp3
+finish.log
+audio/real/search.log
