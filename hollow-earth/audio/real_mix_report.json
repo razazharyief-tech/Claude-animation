@@ -1,0 +1,610 @@
+{
+ "placements": [
+  {
+   "t": 0.2,
+   "sample": "steps_walk",
+   "gain_db": -8
+  },
+  {
+   "t": 4.45,
+   "sample": "steps_walk",
+   "gain_db": -9
+  },
+  {
+   "t": 5.0,
+   "sample": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 6.7,
+   "sample": "pebbles",
+   "gain_db": -10
+  },
+  {
+   "t": 9.6,
+   "sample": "pop_lo",
+   "gain_db": -10
+  },
+  {
+   "t": 11.15,
+   "sample": "hatch",
+   "gain_db": -3
+  },
+  {
+   "t": 12.55,
+   "sample": "thud",
+   "gain_db": -6
+  },
+  {
+   "t": 13.6,
+   "sample": "stairs",
+   "gain_db": -6
+  },
+  {
+   "t": 14.8,
+   "sample": "stairs",
+   "gain_db": -5
+  },
+  {
+   "t": 17.95,
+   "sample": "crack",
+   "gain_db": -2
+  },
+  {
+   "t": 18.3,
+   "sample": "pebbles",
+   "gain_db": -6
+  },
+  {
+   "t": 18.9,
+   "sample": "pebbles",
+   "gain_db": -7
+  },
+  {
+   "t": 19.75,
+   "sample": "rubble",
+   "gain_db": -1
+  },
+  {
+   "t": 19.8,
+   "sample": "swosh_lo",
+   "gain_db": -3
+  },
+  {
+   "t": 20.95,
+   "sample": "fallwind",
+   "gain_db": -3
+  },
+  {
+   "t": 22.5,
+   "sample": "thud_hi",
+   "gain_db": -4
+  },
+  {
+   "t": 22.52,
+   "sample": "swosh",
+   "gain_db": -6
+  },
+  {
+   "t": 23.8,
+   "sample": "thud_hi",
+   "gain_db": -4
+  },
+  {
+   "t": 23.82,
+   "sample": "swosh",
+   "gain_db": -6
+  },
+  {
+   "t": 25.6,
+   "sample": "swosh_lo",
+   "gain_db": -4
+  },
+  {
+   "t": 26.32,
+   "sample": "splash",
+   "gain_db": 0
+  },
+  {
+   "t": 26.34,
+   "sample": "splash2",
+   "gain_db": -4
+  },
+  {
+   "t": 26.45,
+   "sample": "underwater",
+   "gain_db": -6
+  },
+  {
+   "t": 26.6,
+   "sample": "bubbles",
+   "gain_db": -10
+  },
+  {
+   "t": 27.25,
+   "sample": "stroke",
+   "gain_db": -8
+  },
+  {
+   "t": 28.9,
+   "sample": "swim",
+   "gain_db": -8
+  },
+  {
+   "t": 29.0,
+   "sample": "pop",
+   "gain_db": -10
+  },
+  {
+   "t": 31.6,
+   "sample": "shimmer",
+   "gain_db": -8
+  },
+  {
+   "t": 34.0,
+   "sample": "shimmer_s",
+   "gain_db": -8
+  },
+  {
+   "t": 38.64,
+   "sample": "shimmer",
+   "gain_db": -6
+  },
+  {
+   "t": 42.4,
+   "sample": "pop_lo",
+   "gain_db": -10
+  },
+  {
+   "t": 44.0,
+   "sample": "steps_walk",
+   "gain_db": -10
+  },
+  {
+   "t": 49.28,
+   "sample": "shimmer",
+   "gain_db": -5
+  },
+  {
+   "t": 49.3,
+   "sample": "scrape",
+   "gain_db": -8
+  },
+  {
+   "t": 50.4,
+   "sample": "pop",
+   "gain_db": -6
+  },
+  {
+   "t": 50.45,
+   "sample": "shimmer_s",
+   "gain_db": -8
+  },
+  {
+   "t": 59.35,
+   "sample": "thud",
+   "gain_db": -4
+  },
+  {
+   "t": 62.3,
+   "sample": "steps_walk",
+   "gain_db": -11
+  },
+  {
+   "t": 65.5,
+   "sample": "shimmer_s",
+   "gain_db": -9
+  },
+  {
+   "t": 69.12,
+   "sample": "shimmer",
+   "gain_db": -6
+  },
+  {
+   "t": 74.7,
+   "sample": "steps_walk",
+   "gain_db": -10
+  },
+  {
+   "t": 77.9,
+   "sample": "pop_lo",
+   "gain_db": -10
+  },
+  {
+   "t": 81.0,
+   "sample": "chest",
+   "gain_db": -4
+  },
+  {
+   "t": 82.5,
+   "sample": "shimmer",
+   "gain_db": -7
+  },
+  {
+   "t": 82.64,
+   "sample": "paper",
+   "gain_db": -4
+  },
+  {
+   "t": 83.2,
+   "sample": "ding_s",
+   "gain_db": -8
+  },
+  {
+   "t": 85.5,
+   "sample": "shimmer",
+   "gain_db": -6
+  },
+  {
+   "t": 94.2,
+   "sample": "shimmer_s",
+   "gain_db": -7
+  },
+  {
+   "t": 97.2,
+   "sample": "paper",
+   "gain_db": -8
+  },
+  {
+   "t": 98.4,
+   "sample": "paper",
+   "gain_db": -9
+  },
+  {
+   "t": 101.0,
+   "sample": "paper",
+   "gain_db": -7
+  },
+  {
+   "t": 104.0,
+   "sample": "ding_s",
+   "gain_db": -9
+  },
+  {
+   "t": 107.9,
+   "sample": "swosh_lo",
+   "gain_db": -6
+  },
+  {
+   "t": 108.2,
+   "sample": "shimmer",
+   "gain_db": -7
+  },
+  {
+   "t": 110.4,
+   "sample": "swosh_lo",
+   "gain_db": -8
+  },
+  {
+   "t": 112.5,
+   "sample": "paper",
+   "gain_db": -10
+  },
+  {
+   "t": 114.0,
+   "sample": "paper",
+   "gain_db": -11
+  },
+  {
+   "t": 115.84,
+   "sample": "ding",
+   "gain_db": -4
+  },
+  {
+   "t": 118.7,
+   "sample": "shimmer",
+   "gain_db": -5
+  },
+  {
+   "t": 118.72,
+   "sample": "scrape",
+   "gain_db": -7
+  },
+  {
+   "t": 121.35,
+   "sample": "grind",
+   "gain_db": -2
+  },
+  {
+   "t": 122.4,
+   "sample": "grind",
+   "gain_db": -5
+  },
+  {
+   "t": 123.0,
+   "sample": "shimmer",
+   "gain_db": -8
+  },
+  {
+   "t": 127.1,
+   "sample": "shimmer_s",
+   "gain_db": -9
+  },
+  {
+   "t": 129.4,
+   "sample": "ding_s",
+   "gain_db": -10
+  },
+  {
+   "t": 129.7,
+   "sample": "ding_s",
+   "gain_db": -11
+  },
+  {
+   "t": 134.0,
+   "sample": "stroke",
+   "gain_db": -10
+  },
+  {
+   "t": 134.98,
+   "sample": "stroke2",
+   "gain_db": -10
+  },
+  {
+   "t": 135.96,
+   "sample": "stroke",
+   "gain_db": -10
+  },
+  {
+   "t": 136.94,
+   "sample": "stroke2",
+   "gain_db": -10
+  },
+  {
+   "t": 137.92,
+   "sample": "stroke",
+   "gain_db": -10
+  },
+  {
+   "t": 138.9,
+   "sample": "stroke2",
+   "gain_db": -10
+  },
+  {
+   "t": 139.88,
+   "sample": "stroke",
+   "gain_db": -10
+  },
+  {
+   "t": 138.9,
+   "sample": "heart",
+   "gain_db": -6
+  },
+  {
+   "t": 140.4,
+   "sample": "bubbles",
+   "gain_db": -6
+  },
+  {
+   "t": 141.4,
+   "sample": "bubbles",
+   "gain_db": -5
+  },
+  {
+   "t": 142.6,
+   "sample": "splash2",
+   "gain_db": 0
+  },
+  {
+   "t": 142.65,
+   "sample": "rubble2",
+   "gain_db": -6
+  },
+  {
+   "t": 143.4,
+   "sample": "roar1",
+   "gain_db": -1
+  },
+  {
+   "t": 143.42,
+   "sample": "roar2",
+   "gain_db": -4
+  },
+  {
+   "t": 144.2,
+   "sample": "stroke",
+   "gain_db": -6
+  },
+  {
+   "t": 144.8,
+   "sample": "stroke2",
+   "gain_db": -6
+  },
+  {
+   "t": 145.4,
+   "sample": "stroke",
+   "gain_db": -6
+  },
+  {
+   "t": 146.0,
+   "sample": "stroke2",
+   "gain_db": -6
+  },
+  {
+   "t": 146.6,
+   "sample": "stroke",
+   "gain_db": -6
+  },
+  {
+   "t": 147.2,
+   "sample": "stroke2",
+   "gain_db": -6
+  },
+  {
+   "t": 147.8,
+   "sample": "stroke",
+   "gain_db": -6
+  },
+  {
+   "t": 148.4,
+   "sample": "stroke2",
+   "gain_db": -6
+  },
+  {
+   "t": 146.0,
+   "sample": "roar3",
+   "gain_db": -5
+  },
+  {
+   "t": 147.5,
+   "sample": "splash",
+   "gain_db": -11
+  },
+  {
+   "t": 148.9,
+   "sample": "steps_walk",
+   "gain_db": -10
+  },
+  {
+   "t": 158.0,
+   "sample": "shimmer",
+   "gain_db": -4
+  },
+  {
+   "t": 158.05,
+   "sample": "scrape",
+   "gain_db": -9
+  },
+  {
+   "t": 160.75,
+   "sample": "heart",
+   "gain_db": -4
+  },
+  {
+   "t": 162.0,
+   "sample": "heart",
+   "gain_db": -6
+  },
+  {
+   "t": 163.35,
+   "sample": "steps_run",
+   "gain_db": -6
+  },
+  {
+   "t": 164.95,
+   "sample": "steps_run",
+   "gain_db": -6
+  },
+  {
+   "t": 166.45,
+   "sample": "steps_run",
+   "gain_db": -7
+  },
+  {
+   "t": 168.0,
+   "sample": "steps_run",
+   "gain_db": -7
+  },
+  {
+   "t": 169.6,
+   "sample": "stairs_fast",
+   "gain_db": -5
+  },
+  {
+   "t": 172.65,
+   "sample": "hatch_fast",
+   "gain_db": -4
+  },
+  {
+   "t": 173.25,
+   "sample": "thud",
+   "gain_db": -10
+  },
+  {
+   "t": 173.3,
+   "sample": "fall",
+   "gain_db": -8
+  },
+  {
+   "t": 177.2,
+   "sample": "paper",
+   "gain_db": -6
+  },
+  {
+   "t": 183.0,
+   "sample": "shimmer",
+   "gain_db": -6
+  },
+  {
+   "t": 183.05,
+   "sample": "paper",
+   "gain_db": -6
+  },
+  {
+   "t": 186.6,
+   "sample": "heart",
+   "gain_db": -4
+  },
+  {
+   "t": 188.05,
+   "sample": "ding_s",
+   "gain_db": -6
+  },
+  {
+   "t": 188.7,
+   "sample": "ding_s",
+   "gain_db": -9
+  },
+  {
+   "t": 189.4,
+   "sample": "ding_s",
+   "gain_db": -11
+  },
+  {
+   "t": 191.4,
+   "sample": "swosh_lo",
+   "gain_db": -4
+  },
+  {
+   "t": 191.45,
+   "sample": "heart",
+   "gain_db": -4
+  }
+ ],
+ "files_used": [
+  "audio/real/src/bell_ding.mp3",
+  "audio/real/src/big_splash.mp3",
+  "audio/real/src/bodyfall.mp3",
+  "audio/real/src/bubbles.mp3",
+  "audio/real/src/chest_creak.mp3",
+  "audio/real/src/dark_ambience.mp3",
+  "audio/real/src/ding1.mp3",
+  "audio/real/src/drip.mp3",
+  "audio/real/src/emotional_ost.mp3",
+  "audio/real/src/forest_bird.mp3",
+  "audio/real/src/heartbeat.mp3",
+  "audio/real/src/heavy_thud.mp3",
+  "audio/real/src/jungle.mp3",
+  "audio/real/src/map_unfold.mp3",
+  "audio/real/src/mountain_wind.mp3",
+  "audio/real/src/mystery_music.mp3",
+  "audio/real/src/pebbles.mp3",
+  "audio/real/src/pop2.mp3",
+  "audio/real/src/pop5.mp3",
+  "audio/real/src/roar2.mp3",
+  "audio/real/src/roar_didg.mp3",
+  "audio/real/src/roar_low.mp3",
+  "audio/real/src/rock_collapse.mp3",
+  "audio/real/src/rock_splash.mp3",
+  "audio/real/src/rubble1.mp3",
+  "audio/real/src/rubble2.mp3",
+  "audio/real/src/run_gravel.mp3",
+  "audio/real/src/rusty_hatch.mp3",
+  "audio/real/src/shimmer.mp3",
+  "audio/real/src/stone_grind.mp3",
+  "audio/real/src/stone_scrape.mp3",
+  "audio/real/src/stone_stairs.mp3",
+  "audio/real/src/swimming.mp3",
+  "audio/real/src/swosh.flac",
+  "audio/real/src/underwater.mp3",
+  "audio/real/src/walk_gravel.mp3",
+  "audio/real/src/water_lap.mp3",
+  "audio/real/src/waterfall.mp3",
+  "audio/real/src/wind_scape.mp3"
+ ],
+ "bus_peak_dbfs": {
+  "sfx": -9.1,
+  "amb": -18.3,
+  "music": -15.4
+ }
+}
