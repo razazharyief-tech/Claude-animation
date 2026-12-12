@@ -1,0 +1,29 @@
+[
+ {
+  "title": "File:1570 Typus Orbis Terrarum Ortelius.jpg",
+  "license": "Public domain",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Abraham_Ortelius\" class=\"extiw\" title=\"w:en:Abraham Ortelius\"><span title",
+  "page": "https://commons.wikimedia.org/wiki/File:1570_Typus_Orbis_Terrarum_Ortelius.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1570_Typus_Orbis_Terrarum_Ortelius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/1570_Typus_Orbis_Terrarum_Ortelius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "refs/ortelius_1570.jpg"
+ },
+ {
+  "title": "File:Hollow Earth theory.jpg",
+  "license": "Public domain",
+  "artist": "John Cleves Symmes, Jr.",
+  "page": "https://commons.wikimedia.org/wiki/File:Hollow_Earth_theory.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hollow_Earth_theory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hollow_Earth_theory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "refs/symmes_hollow_earth.jpg"
+ },
+ {
+  "title": "File:Map of the Interior World (1892, B&W version).png",
+  "license": "Public domain",
+  "artist": "C. Durand Chapman",
+  "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Interior_World_(1892,_B%26W_version).png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Map_of_the_Interior_World_%281892%2C_B%26W_version%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Map_of_the_Interior_World_%281892%2C_B%26W_version%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "refs/interior_world_1892.png"
+ }
+]

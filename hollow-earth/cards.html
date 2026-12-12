@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); font-weight: 900; } body{margin:0;background:#9ab}</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body><canvas id="c" width="2000" height="2200"></canvas>
+<script type="module">
+import { drawHuman, drawBag, run, ABU, CUST, UNCLE, KID, AUNTY, EXPLORER, W, H, FOOT } from './src/chars2d.js';
+await document.fonts.load('900 20px Cap');
+const g = document.getElementById('c').getContext('2d');
+const poses = JSON.parse(decodeURIComponent(location.hash.slice(1) || '[]'));
+const specs = { ABU, CUST, UNCLE, KID, AUNTY, EXPLORER };
+poses.forEach((p, i) => { g.save(); g.translate((i % 4) * 500, Math.floor(i / 4) * 550); g.scale(0.5, 0.5); g.fillStyle = i % 2 ? '#a9c' : '#bcd'; g.fillRect(0, 0, W, H);
+  if (p.run) Object.assign(p.pose, run(p.run, p.pose.facing || 1));
+  if (p.bag) drawBag(g, 500, 300, p.bag); else drawHuman(g, specs[p.spec || 'ABU'], p.pose); g.restore(); });
+window.done = true;
+</script></body></html>
