@@ -350,14 +350,14 @@ const sG1 = shot(GROTTO, (S, c, lt, t) => {
   const swim = range(t, 28.9, 31.0);
   const P0 = V(0, 0, -1.4);
   const yy = t < land ? (land - t) * 6 : t < 27.2 ? -1.6 + Math.min(1, (t - land) * 2.2) * 0.9 : -0.85 + swim * 0.85;
-  S.ex.group.position.set(P0.x + swim * 0.2, yy, P0.z + swim * 2.0);
+  S.ex.group.position.set(P0.x + swim * 0.2, yy, P0.z + swim * 0.8);
   const eyes = t < 27.75 ? 'blink' : t < 28.85 ? 'neutral' : 'shock';
   S.ex.set(EXH(t, t < land ? { facing: 0, expr: 'shock', mouth: 1, armL: [-2.6, 0.2], armR: [2.6, -0.2] } : { facing: 0.1, expr: eyes, armL: [-1.4 + Math.sin(t * 6) * 0.5, -0.4], armR: [1.4 - Math.sin(t * 6) * 0.5, 0.4], mouth: t > 28.85 && t < 30 ? 0.7 : 0, sweat: t > 28.85 ? 1.2 : 0 }));
   S.splash.update(P0.clone().add(V(0, 0.02, 0)), t - land, { scale: 1.2 });
   pop(S.T.splash, t, land, V(0.1, 1.6, -1.2), { dur: 1.2, size: 0.4 });
   pop(S.T.q, t, 28.9, V(0.3, 1.4, -0.6), { dur: 1.4, size: 0.34 });
   const k = easeInOut(range(t, 26.3, 31.5));
-  const d = orbit(c, V(0, lerp(0.6, 0.4, k), lerp(-1.3, -0.4, k)), lerp(8, -10, k), lerp(4.2, 2.8, k), lerp(1.2, 0.8, k), { s: shake(t * 2, t < 27 ? 4 : 0.6) });
+  const d = orbit(c, V(0, lerp(0.6, 0.5, k), lerp(-1.3, -0.8, k)), lerp(8, -10, k), lerp(4.2, 3.4, k), lerp(1.2, 1.0, k), { s: shake(t * 2, t < 27 ? 4 : 0.6) });
   S.ex.face(c); followSun(S.scene, V(0, 0, -1));
   return { dof: DOF(d, 0.005), bloom: 0.35, grade: { sat: 1.05, tint: [0.98, 1.02, 1.0] } };
 });
