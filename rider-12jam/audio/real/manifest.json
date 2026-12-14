@@ -1,0 +1,368 @@
+[
+ {
+  "name": "alarm",
+  "file": "audio/real/src/alarm.mp3",
+  "title": "Digital Alarm.wav",
+  "creator": "Tempouser",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Tempouser/sounds/123349",
+  "source_url": "https://cdn.freesound.org/previews/123/123349_822037-hq.mp3",
+  "dur": 5.3
+ },
+ {
+  "name": "vibrate",
+  "file": "audio/real/src/vibrate.mp3",
+  "title": "cell phone vibrate glass_loopable.wav",
+  "creator": "mobaudio",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/mobaudio/sounds/384487",
+  "source_url": "https://cdn.freesound.org/previews/384/384487_208707-hq.mp3",
+  "dur": 3.03
+ },
+ {
+  "name": "ping2",
+  "file": "audio/real/src/ping2.mp3",
+  "title": "Ping Ping.wav",
+  "creator": "MATRIXXX_",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/MATRIXXX_/sounds/445058",
+  "source_url": "https://cdn.freesound.org/previews/445/445058_6142149-hq.mp3",
+  "dur": 3.0
+ },
+ {
+  "name": "ping",
+  "file": "audio/real/src/ping.mp3",
+  "title": "Supershort Ping, Or Short Notification.wav",
+  "creator": "MATRIXXX_",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/MATRIXXX_/sounds/495650",
+  "source_url": "https://cdn.freesound.org/previews/495/495650_6142149-hq.mp3",
+  "dur": 0.17
+ },
+ {
+  "name": "click",
+  "file": "audio/real/src/click.mp3",
+  "title": "SFX UI Button Click",
+  "creator": "suntemple",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/suntemple/sounds/253168",
+  "source_url": "https://cdn.freesound.org/previews/253/253168_4404552-hq.mp3",
+  "dur": 0.16
+ },
+ {
+  "name": "city",
+  "file": "audio/real/src/city.mp3",
+  "title": "busy city 05",
+  "creator": "rucisko",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/rucisko/sounds/462494",
+  "source_url": "https://cdn.freesound.org/previews/462/462494_2978883-hq.mp3",
+  "dur": 60.82
+ },
+ {
+  "name": "horn",
+  "file": "audio/real/src/horn.mp3",
+  "title": "Car Horn",
+  "creator": "danlucaz",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/danlucaz/sounds/517673",
+  "source_url": "https://cdn.freesound.org/previews/517/517673_9996727-hq.mp3",
+  "dur": 2.03
+ },
+ {
+  "name": "carpass",
+  "file": "audio/real/src/carpass.mp3",
+  "title": "Fast Car Passing by",
+  "creator": "danlucaz",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/danlucaz/sounds/517738",
+  "source_url": "https://cdn.freesound.org/previews/517/517738_9996727-hq.mp3",
+  "dur": 5.12
+ },
+ {
+  "name": "knock",
+  "file": "audio/real/src/knock.mp3",
+  "title": "Door Knock - with urgency.wav",
+  "creator": "FreqMan",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/FreqMan/sounds/144510",
+  "source_url": "https://cdn.freesound.org/previews/144/144510_92661-hq.mp3",
+  "dur": 1.9
+ },
+ {
+  "name": "slam",
+  "file": "audio/real/src/slam.mp3",
+  "title": "Door slam far.aiff",
+  "creator": "kd_jack",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/kd_jack/sounds/217796",
+  "source_url": "https://cdn.freesound.org/previews/217/217796_1560047-hq.mp3",
+  "dur": 1.69
+ },
+ {
+  "name": "rain",
+  "file": "audio/real/src/rain.mp3",
+  "title": "Heavy rain outside my room.wav",
+  "creator": "maaark",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/maaark/sounds/23234",
+  "source_url": "https://cdn.freesound.org/previews/23/23234_36720-hq.mp3",
+  "dur": 61.6
+ },
+ {
+  "name": "rainwind",
+  "file": "audio/real/src/rainwind.mp3",
+  "title": "Heavy Rain & Wind.aif",
+  "creator": "jackcursham",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/jackcursham/sounds/467326",
+  "source_url": "https://cdn.freesound.org/previews/467/467326_6597506-hq.mp3",
+  "dur": 23.33
+ },
+ {
+  "name": "thunder",
+  "file": "audio/real/src/thunder.mp3",
+  "title": "thunder 1.wav",
+  "creator": "infopablo",
+  "license": "BY 3.0",
+  "page": "https://freesound.org/people/infopablo/sounds/21887",
+  "source_url": "https://cdn.freesound.org/previews/21/21887_38064-hq.mp3",
+  "dur": 9.61
+ },
+ {
+  "name": "thunder2",
+  "file": "audio/real/src/thunder2.mp3",
+  "title": "Thunder rumbling, underwater, outdoors_Thunder rumbling.aif",
+  "creator": "carroll27",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/carroll27/sounds/151854",
+  "source_url": "https://cdn.freesound.org/previews/151/151854_2094213-hq.mp3",
+  "dur": 2.79
+ },
+ {
+  "name": "cafe",
+  "file": "audio/real/src/cafe.mp3",
+  "title": "Cafe Ambience Day - 2 - Sound Devices 702 - Senn K6.WAV",
+  "creator": "lunchmoney",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/lunchmoney/sounds/380201",
+  "source_url": "https://cdn.freesound.org/previews/380/380201_6692504-hq.mp3",
+  "dur": 38.41
+ },
+ {
+  "name": "tick",
+  "file": "audio/real/src/tick.mp3",
+  "title": "Clock Ticking",
+  "creator": "unfa",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/unfa/sounds/154906",
+  "source_url": "https://cdn.freesound.org/previews/154/154906_1038806-hq.mp3",
+  "dur": 10.01
+ },
+ {
+  "name": "gulp",
+  "file": "audio/real/src/gulp.mp3",
+  "title": "Gulp.mp3",
+  "creator": "EchoCinematics",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/EchoCinematics/sounds/133977",
+  "source_url": "https://cdn.freesound.org/previews/133/133977_823769-hq.mp3",
+  "dur": 1.63
+ },
+ {
+  "name": "nightcity",
+  "file": "audio/real/src/nightcity.mp3",
+  "title": "Night city atmosphere",
+  "creator": "Soundkrampf",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Soundkrampf/sounds/237329",
+  "source_url": "https://cdn.freesound.org/previews/237/237329_3435865-hq.mp3",
+  "dur": 67.72
+ },
+ {
+  "name": "crickets",
+  "file": "audio/real/src/crickets.mp3",
+  "title": "crickets night forest with 2 sharp close cicadas back and forth.flac",
+  "creator": "kyles",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/kyles/sounds/453862",
+  "source_url": "https://cdn.freesound.org/previews/453/453862_612689-hq.mp3",
+  "dur": 35.41
+ },
+ {
+  "name": "money",
+  "file": "audio/real/src/money.mp3",
+  "title": "Counting Money faster (bills).wav",
+  "creator": "contadordehistoriascast",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/contadordehistoriascast/sounds/407137",
+  "source_url": "https://cdn.freesound.org/previews/407/407137_7939334-hq.mp3",
+  "dur": 9.34
+ },
+ {
+  "name": "coins",
+  "file": "audio/real/src/coins.mp3",
+  "title": "Coins",
+  "creator": "Mateusz_Chenc",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Mateusz_Chenc/sounds/512216",
+  "source_url": "https://cdn.freesound.org/previews/512/512216_10756146-hq.mp3",
+  "dur": 0.44
+ },
+ {
+  "name": "scratch",
+  "file": "audio/real/src/scratch.mp3",
+  "title": "Record Scratch #4",
+  "creator": "musicvision31",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/musicvision31/sounds/431777",
+  "source_url": "https://cdn.freesound.org/previews/431/431777_817038-hq.mp3",
+  "dur": 1.88
+ },
+ {
+  "name": "boom",
+  "file": "audio/real/src/boom.mp3",
+  "title": "Bright Cinematic Boom (Fast Reverb)",
+  "creator": "cookies+policy",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/cookies+policy/sounds/555245",
+  "source_url": "https://cdn.freesound.org/previews/555/555245_10713160-hq.mp3",
+  "dur": 6.0
+ },
+ {
+  "name": "whoosh",
+  "file": "audio/real/src/whoosh.mp3",
+  "title": "Whoosh #1",
+  "creator": "Kinoton",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Kinoton/sounds/427823",
+  "source_url": "https://cdn.freesound.org/previews/427/427823_2247456-hq.mp3",
+  "dur": 0.8
+ },
+ {
+  "name": "whoosh2",
+  "file": "audio/real/src/whoosh2.mp3",
+  "title": "whoosh.wav",
+  "creator": "LloydEvans09",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/LloydEvans09/sounds/332003",
+  "source_url": "https://cdn.freesound.org/previews/332/332003_2567799-hq.mp3",
+  "dur": 0.73
+ },
+ {
+  "name": "chime",
+  "file": "audio/real/src/chime.mp3",
+  "title": "GLEAM-GLOW-SFX-CHIME.wav",
+  "creator": "newagesoup",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/newagesoup/sounds/351408",
+  "source_url": "https://cdn.freesound.org/previews/351/351408_4067257-hq.mp3",
+  "dur": 5.38
+ },
+ {
+  "name": "glimmer",
+  "file": "audio/real/src/glimmer.mp3",
+  "title": "Glimmer.wav",
+  "creator": "opticaillusions",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/opticaillusions/sounds/521873",
+  "source_url": "https://cdn.freesound.org/previews/521/521873_7363906-hq.mp3",
+  "dur": 4.8
+ },
+ {
+  "name": "skid",
+  "file": "audio/real/src/skid.mp3",
+  "title": "R03-19-Old Auto Tire Skid.wav",
+  "creator": "craigsmith",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/craigsmith/sounds/481668",
+  "source_url": "https://cdn.freesound.org/previews/481/481668_2524442-hq.mp3",
+  "dur": 5.59
+ },
+ {
+  "name": "kick",
+  "file": "audio/real/src/kick.mp3",
+  "title": "Motorcycle Kickstart and Rev",
+  "creator": "bone666138",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/bone666138/sounds/202809"
+ },
+ {
+  "name": "passby",
+  "file": "audio/real/src/passby.mp3",
+  "title": "Motorcycle passing by (Yamaha MT-03) 8",
+  "creator": "dycmaster",
+  "license": "BY 3.0",
+  "page": "https://freesound.org/people/dycmaster/sounds/368214"
+ },
+ {
+  "name": "idle",
+  "file": "audio/real/src/idle.mp3",
+  "title": "Motorbike Idling.wav",
+  "creator": "lmbubec",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/lmbubec/sounds/119455"
+ },
+ {
+  "name": "keys",
+  "file": "audio/real/src/keys.mp3",
+  "title": "Keys jingling",
+  "creator": "Lightnessko",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Lightnessko/sounds/390324"
+ },
+ {
+  "name": "deepwhoosh",
+  "file": "audio/real/src/deepwhoosh.mp3",
+  "title": "Deep Whoosh #1",
+  "creator": "Kinoton",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Kinoton/sounds/351256"
+ },
+ {
+  "name": "glitter",
+  "file": "audio/real/src/glitter.mp3",
+  "title": "Jewel Glitter.wav",
+  "creator": "opticaillusions",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/opticaillusions/sounds/614867"
+ },
+ {
+  "name": "pop",
+  "file": "audio/real/src/pop.mp3",
+  "title": "Pop!.aif",
+  "creator": "oldedgar",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/oldedgar/sounds/97978"
+ },
+ {
+  "name": "heavy_thud",
+  "file": "audio/real/src/heavy_thud.mp3",
+  "title": "One Heavy Thud",
+  "creator": "AVstudent",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/AVstudent/sounds/732783",
+  "source_url": "https://cdn.freesound.org/previews/732/732783_5610899-hq.mp3",
+  "dur": 3.59
+ },
+ {
+  "name": "bag_rustle",
+  "file": "audio/real/src/bag_rustle.mp3",
+  "title": "plastic bag rustle",
+  "creator": "vladnegrila",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/vladnegrila/sounds/339961",
+  "source_url": "https://cdn.freesound.org/previews/339/339961_3669461-hq.mp3",
+  "dur": 25.85
+ },
+ {
+  "name": "heartbeat",
+  "file": "audio/real/src/heartbeat.mp3",
+  "title": "Four Heartbeats HQ_BeatSmith.wav",
+  "creator": "Lunardrive",
+  "license": "CC0 1.0",
+  "page": "https://freesound.org/people/Lunardrive/sounds/22416",
+  "source_url": "https://cdn.freesound.org/previews/22/22416_120830-hq.mp3",
+  "dur": 3.61
+ }
+]
