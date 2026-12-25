@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Putri Iklan v2 backdrop</title>
+<style>
+  @font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); font-weight: 900; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1920px; height: 1080px; }
+  canvas { display: block; }
+  #cap { display: none !important;
+    position: absolute; left: 60px; right: 60px; top: 1298px; text-align: center;
+    font: 900 80px/1.1 'Cap', sans-serif; color: #fff; letter-spacing: -0.2px;
+    text-shadow: 0 5px 0 rgba(20,14,20,.85), 0 6px 16px rgba(0,0,0,.45);
+    -webkit-text-stroke: 4px #1f1820; paint-order: stroke fill;
+  }
+  #big { position: absolute; left: 40px; right: 40px; top: 42%; text-align: center; font: 900 150px/1.0 'Cap', sans-serif; color: #fff; opacity: 0; white-space: pre-line;
+    -webkit-text-stroke: 6px #1f1820; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(20,14,20,.85), 0 0 40px rgba(255,180,60,.55); transform: translateY(-50%); }
+  #fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+  #hud { display: none; position: fixed; left: 1940px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><div id="fade"></div><div id="big"></div><div id="cap"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

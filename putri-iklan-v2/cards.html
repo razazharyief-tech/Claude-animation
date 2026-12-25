@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); font-weight: 900; } body{margin:0;background:#9ab}</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body><canvas id="c" width="2000" height="2200"></canvas>
+<script type="module">
+import { drawChibi, ABANG, PUTRI, MAK, UNCLE, W, H } from './src/chibi.js';
+import { drawCat, drawRooster, drawSheep, drawBolster, drawHairWave } from './src/critters.js';
+await document.fonts.load('900 20px Cap');
+const g = document.getElementById('c').getContext('2d');
+const poses = JSON.parse(decodeURIComponent(location.hash.slice(1) || '[]'));
+const specs = { ABANG, PUTRI, MAK, UNCLE };
+poses.forEach((p, i) => { g.save(); g.translate((i % 4) * 500, Math.floor(i / 4) * 550); g.scale(0.5, 0.5); g.fillStyle = i % 2 ? '#c9b8e0' : '#bcd8ee'; g.fillRect(0, 0, W, H);
+  const k = p.k || 'ABANG';
+  if (k === 'cat') drawCat(g, p.pose || {}); else if (k === 'rooster') drawRooster(g, p.pose || {}); else if (k === 'sheep') drawSheep(g, p.pose || {}); else if (k === 'bolster') drawBolster(g, p.pose || {}); else if (k === 'wave') drawHairWave(g, p.pose || {});
+  else drawChibi(g, specs[k], p.pose || {}); g.restore(); });
+window.done = true;
+</script></body></html>
